@@ -29,7 +29,7 @@ const FEATURES = [
 
 export default function LandingPage() {
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-white">
+    <div className="min-h-screen w-full overflow-x-hidden bg-[#0a0a0a] text-white">
 
       {/* ── NAV ── */}
       <nav className="fixed top-0 inset-x-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-sm border-b border-white/5">
