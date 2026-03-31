@@ -317,7 +317,7 @@ export default function StudyPage() {
                   {current.phonetic && (
                     <div className="text-white/50 text-base mt-2 text-center">{current.phonetic}</div>
                   )}
-                  <div className="mt-4 text-white/25 text-xs">Click or press Space to flip</div>
+                  <div className="mt-4 text-white/50 text-xs">Click or press Space to flip</div>
                 </div>
 
                 {/* Back — English translation */}
@@ -326,7 +326,7 @@ export default function StudyPage() {
                   <div className="text-2xl sm:text-3xl font-semibold text-center leading-snug">
                     {current.english}
                   </div>
-                  <div className="mt-4 text-white/30 text-xs">How well did you know this?</div>
+                  <div className="mt-4 text-white/50 text-xs">How well did you know this?</div>
                 </div>
               </div>
             </div>
@@ -338,6 +338,7 @@ export default function StudyPage() {
                   <button
                     key={r.value}
                     onClick={() => handleRating(r.value)}
+                    aria-label={`${r.label} — next review in ${r.sublabel} (press ${r.value})`}
                     className={`flex-1 min-w-[80px] ${r.color} text-white font-semibold py-3 px-4 rounded-xl transition-all text-sm`}
                   >
                     <div>{r.label}</div>
@@ -354,7 +355,7 @@ export default function StudyPage() {
               </button>
             )}
 
-            <p className="text-white/25 text-xs text-center">
+            <p className="text-white/50 text-xs text-center">
               Keyboard: <kbd className="bg-white/5 px-1.5 py-0.5 rounded text-xs">Space</kbd> to flip ·{' '}
               <kbd className="bg-white/5 px-1.5 py-0.5 rounded text-xs">1</kbd>–
               <kbd className="bg-white/5 px-1.5 py-0.5 rounded text-xs">4</kbd> to rate

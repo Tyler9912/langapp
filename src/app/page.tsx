@@ -185,7 +185,7 @@ export default function LandingPage() {
       </section>
 
       {/* ── FOOTER ── */}
-      <footer className="border-t border-white/5 py-8 px-4 text-center text-white/30 text-sm">
+      <footer className="border-t border-white/5 py-8 px-4 text-center text-white/50 text-sm">
         <p>© {new Date().getFullYear()} LinguaRep. All rights reserved.</p>
       </footer>
     </div>
