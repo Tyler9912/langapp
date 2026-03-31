@@ -1,0 +1,707 @@
+{
+  "language": "Spanish",
+  "easy": [
+    {
+      "id": "es-001",
+      "native": "Hola, yo soy un hombre que vive en la ciudad con su perro y todos los días caminamos juntos por el parque antes del trabajo.",
+      "english": "Hello, I am a man who lives in the city with his dog and every day we walk together through the park before work.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-002",
+      "native": "Mi madre tiene una casa grande donde ella hace la comida para toda la familia cada domingo por la tarde.",
+      "english": "My mother has a big house where she makes food for the whole family every Sunday afternoon.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-003",
+      "native": "El año pasado nosotros fuimos a un país nuevo porque queríamos conocer otra cultura, aprender el idioma y ver lugares históricos.",
+      "english": "Last year we went to a new country because we wanted to experience another culture, learn the language, and see historical places.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-004",
+      "native": "Hay mucho trabajo hoy, pero también hay tiempo para descansar un poco después de las seis de la tarde si terminamos antes.",
+      "english": "There is a lot of work today, but there is also time to rest a little after six in the evening if we finish early.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-005",
+      "native": "Este hombre siempre lleva su sombrero cuando sale por la mañana, aunque no haga sol y todo el mundo lo mire en el autobús.",
+      "english": "This man always wears his hat when he goes out in the morning, even though it's not sunny and everyone stares at him on the bus.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-006",
+      "native": "El gobierno del estado quiere hacer un nuevo sistema de educación para los niños pequeños que incluya más arte, música y deporte.",
+      "english": "The state government wants to create a new education system for young children that includes more art, music, and sports.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-007",
+      "native": "Cuando llega la noche, mi padre lee el periódico y escucha música mientras bebe su café en el sillón del salón.",
+      "english": "When night comes, my father reads the newspaper and listens to music while drinking his coffee in the living room armchair.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-008",
+      "native": "Si quieres encontrar un buen empleo, debes tener conocimiento, experiencia y mucha paciencia porque el proceso puede tomar varios meses.",
+      "english": "If you want to find a good job, you need to have knowledge, experience, and a lot of patience because the process can take several months.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-009",
+      "native": "El presidente del partido habló sobre los derechos de la gente y el desarrollo económico del país durante más de dos horas.",
+      "english": "The party president spoke about the rights of the people and the country's economic development for more than two hours.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-010",
+      "native": "Después de la guerra, el pueblo buscó la paz y construyó nuevas leyes para proteger a todos, especialmente a las mujeres y los niños.",
+      "english": "After the war, the people sought peace and built new laws to protect everyone, especially women and children.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-011",
+      "native": "Nunca había visto tanta agua en la calle hasta que llegó la tormenta más grande del año y cerró todas las escuelas de la región.",
+      "english": "I had never seen so much water in the street until the biggest storm of the year arrived and closed all the schools in the region.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-012",
+      "native": "Ella quiere estudiar medicina en la universidad porque su sueño es ser médica y ayudar a los enfermos en los hospitales más pobres.",
+      "english": "She wants to study medicine at university because her dream is to be a doctor and help sick people in the poorest hospitals.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-013",
+      "native": "Nuestro equipo de fútbol ganó el partido más importante de la temporada con un gol en el último momento, y toda la ciudad salió a celebrar.",
+      "english": "Our soccer team won the most important game of the season with a last-minute goal, and the whole city came out to celebrate.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-014",
+      "native": "El mercado local vende productos frescos a buen precio, y la gente va allí cada semana para comprar frutas, verduras y pan recién hecho.",
+      "english": "The local market sells fresh products at good prices, and people go there every week to buy fruits, vegetables, and freshly baked bread.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-015",
+      "native": "Por la mañana temprano salgo a correr por el parque antes de ir a la oficina, porque me ayuda a pensar mejor durante el día.",
+      "english": "Early in the morning I go out to run through the park before going to the office, because it helps me think more clearly during the day.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-016",
+      "native": "El banco central anunció que la economía del país creció un tres por ciento gracias a las exportaciones y la inversión extranjera.",
+      "english": "The central bank announced that the country's economy grew three percent thanks to exports and foreign investment.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-017",
+      "native": "La tecnología cambia muy rápido y es necesario aprender cosas nuevas constantemente para no quedarse atrás en el mundo laboral moderno.",
+      "english": "Technology changes very fast and it is necessary to constantly learn new things to not fall behind in the modern working world.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-018",
+      "native": "Le dije a mi amigo que viniera a cenar, pero él llegó dos horas tarde con un pato que insistía en llamar 'mi compañero de trabajo'.",
+      "english": "I told my friend to come to dinner, but he arrived two hours late with a duck he insisted on calling 'my work colleague'.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-019",
+      "native": "Cada vez que paso por ese lugar, recuerdo los momentos buenos que viví allí con mi familia cuando éramos jóvenes y no teníamos preocupaciones.",
+      "english": "Every time I pass by that place, I remember the good times I had there with my family when we were young and had no worries.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-020",
+      "native": "El médico me dijo que debo comer mejor, hacer ejercicio y dormir al menos ocho horas para mejorar mi salud y sentirme con más energía.",
+      "english": "The doctor told me I need to eat better, exercise, and sleep at least eight hours to improve my health and feel more energetic.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ],
+  "advanced": [
+    {
+      "id": "es-001",
+      "native": "Hola, yo soy un hombre que vive en la ciudad con su perro y todos los días caminamos juntos por el parque antes del trabajo.",
+      "english": "Hello, I am a man who lives in the city with his dog and every day we walk together through the park before work.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-002",
+      "native": "Mi madre tiene una casa grande donde ella hace la comida para toda la familia cada domingo por la tarde.",
+      "english": "My mother has a big house where she makes food for the whole family every Sunday afternoon.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-003",
+      "native": "El año pasado nosotros fuimos a un país nuevo porque queríamos conocer otra cultura, aprender el idioma y ver lugares históricos.",
+      "english": "Last year we went to a new country because we wanted to experience another culture, learn the language, and see historical places.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-004",
+      "native": "Hay mucho trabajo hoy, pero también hay tiempo para descansar un poco después de las seis de la tarde si terminamos antes.",
+      "english": "There is a lot of work today, but there is also time to rest a little after six in the evening if we finish early.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-005",
+      "native": "Este hombre siempre lleva su sombrero cuando sale por la mañana, aunque no haga sol y todo el mundo lo mire en el autobús.",
+      "english": "This man always wears his hat when he goes out in the morning, even though it's not sunny and everyone stares at him on the bus.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-006",
+      "native": "El gobierno del estado quiere hacer un nuevo sistema de educación para los niños pequeños que incluya más arte, música y deporte.",
+      "english": "The state government wants to create a new education system for young children that includes more art, music, and sports.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-007",
+      "native": "Cuando llega la noche, mi padre lee el periódico y escucha música mientras bebe su café en el sillón del salón.",
+      "english": "When night comes, my father reads the newspaper and listens to music while drinking his coffee in the living room armchair.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-008",
+      "native": "Si quieres encontrar un buen empleo, debes tener conocimiento, experiencia y mucha paciencia porque el proceso puede tomar varios meses.",
+      "english": "If you want to find a good job, you need to have knowledge, experience, and a lot of patience because the process can take several months.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-009",
+      "native": "El presidente del partido habló sobre los derechos de la gente y el desarrollo económico del país durante más de dos horas.",
+      "english": "The party president spoke about the rights of the people and the country's economic development for more than two hours.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-010",
+      "native": "Después de la guerra, el pueblo buscó la paz y construyó nuevas leyes para proteger a todos, especialmente a las mujeres y los niños.",
+      "english": "After the war, the people sought peace and built new laws to protect everyone, especially women and children.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-011",
+      "native": "Nunca había visto tanta agua en la calle hasta que llegó la tormenta más grande del año y cerró todas las escuelas de la región.",
+      "english": "I had never seen so much water in the street until the biggest storm of the year arrived and closed all the schools in the region.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-012",
+      "native": "Ella quiere estudiar medicina en la universidad porque su sueño es ser médica y ayudar a los enfermos en los hospitales más pobres.",
+      "english": "She wants to study medicine at university because her dream is to be a doctor and help sick people in the poorest hospitals.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-013",
+      "native": "Nuestro equipo de fútbol ganó el partido más importante de la temporada con un gol en el último momento, y toda la ciudad salió a celebrar.",
+      "english": "Our soccer team won the most important game of the season with a last-minute goal, and the whole city came out to celebrate.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-014",
+      "native": "El mercado local vende productos frescos a buen precio, y la gente va allí cada semana para comprar frutas, verduras y pan recién hecho.",
+      "english": "The local market sells fresh products at good prices, and people go there every week to buy fruits, vegetables, and freshly baked bread.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-015",
+      "native": "Por la mañana temprano salgo a correr por el parque antes de ir a la oficina, porque me ayuda a pensar mejor durante el día.",
+      "english": "Early in the morning I go out to run through the park before going to the office, because it helps me think more clearly during the day.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-016",
+      "native": "El banco central anunció que la economía del país creció un tres por ciento gracias a las exportaciones y la inversión extranjera.",
+      "english": "The central bank announced that the country's economy grew three percent thanks to exports and foreign investment.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-017",
+      "native": "La tecnología cambia muy rápido y es necesario aprender cosas nuevas constantemente para no quedarse atrás en el mundo laboral moderno.",
+      "english": "Technology changes very fast and it is necessary to constantly learn new things to not fall behind in the modern working world.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-018",
+      "native": "Le dije a mi amigo que viniera a cenar, pero él llegó dos horas tarde con un pato que insistía en llamar 'mi compañero de trabajo'.",
+      "english": "I told my friend to come to dinner, but he arrived two hours late with a duck he insisted on calling 'my work colleague'.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-019",
+      "native": "Cada vez que paso por ese lugar, recuerdo los momentos buenos que viví allí con mi familia cuando éramos jóvenes y no teníamos preocupaciones.",
+      "english": "Every time I pass by that place, I remember the good times I had there with my family when we were young and had no worries.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-020",
+      "native": "El médico me dijo que debo comer mejor, hacer ejercicio y dormir al menos ocho horas para mejorar mi salud y sentirme con más energía.",
+      "english": "The doctor told me I need to eat better, exercise, and sleep at least eight hours to improve my health and feel more energetic.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-021",
+      "native": "La investigación científica es importante para el desarrollo de nuevos tratamientos contra las enfermedades que todavía no tienen cura.",
+      "english": "Scientific research is important for the development of new treatments against diseases that still have no cure.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-022",
+      "native": "Aunque el problema parecía muy difícil al principio, encontramos la solución trabajando juntos durante varios días sin dormir casi nada.",
+      "english": "Although the problem seemed very difficult at first, we found the solution by working together for several days with hardly any sleep.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-023",
+      "native": "Hoy es el último día del mes y todavía tenemos que pagar el alquiler, comprar comida y llevar el coche al mecánico.",
+      "english": "Today is the last day of the month and we still have to pay the rent, buy food, and take the car to the mechanic.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-024",
+      "native": "El niño preguntó por qué el cielo es azul, y su padre pasó una hora explicándole la ciencia detrás de ese fenómeno natural tan simple.",
+      "english": "The child asked why the sky is blue, and his father spent an hour explaining the science behind that seemingly simple natural phenomenon.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-025",
+      "native": "En este mundo moderno, la información viaja muy rápido a través de internet y el teléfono, lo que cambia la manera en que nos comunicamos.",
+      "english": "In this modern world, information travels very fast through the internet and the phone, which changes the way we communicate.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-026",
+      "native": "La comunidad organizó un programa cultural con música, arte y comida típica para celebrar la historia local y atraer a los turistas de la región.",
+      "english": "The community organized a cultural program with music, art, and traditional food to celebrate local history and attract tourists from the region.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-027",
+      "native": "Mi hijo quiere aprender a tocar la guitarra, pero primero tiene que terminar sus clases en la escuela y hacer toda la tarea.",
+      "english": "My son wants to learn to play guitar, but first he has to finish his classes at school and complete all his homework.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-028",
+      "native": "El servicio de salud pública necesita más dinero y personal para atender a todos los pacientes de manera eficiente, especialmente en las zonas rurales.",
+      "english": "The public health service needs more money and staff to efficiently serve all patients, especially in rural areas.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-029",
+      "native": "El director general de la empresa presentó el nuevo proyecto ante los inversores internacionales y consiguió el contrato más grande del año.",
+      "english": "The company's general director presented the new project to international investors and secured the largest contract of the year.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-030",
+      "native": "Entre las muchas cosas que aprendí en la vida, la más importante es saber cuándo pedir ayuda y no intentar hacerlo todo solo.",
+      "english": "Among the many things I've learned in life, the most important is knowing when to ask for help and not trying to do everything alone.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-031",
+      "native": "El proceso de producción en la fábrica usa nueva tecnología para reducir costos y aumentar la calidad del producto final que se exporta.",
+      "english": "The production process in the factory uses new technology to reduce costs and increase the quality of the final exported product.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-032",
+      "native": "La mujer que vive al lado de mi casa tiene veinte gatos y todos duermen en su cama, lo cual explica por qué nunca descansa bien.",
+      "english": "The woman who lives next to my house has twenty cats and they all sleep in her bed, which explains why she never rests well.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-033",
+      "native": "Generalmente, el precio del petróleo afecta directamente al coste del transporte y la industria, lo cual impacta a todos los consumidores finales.",
+      "english": "Generally, the price of oil directly affects the cost of transportation and industry, which impacts all end consumers.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-034",
+      "native": "Durante la semana pasada hubo reuniones importantes sobre el medio ambiente y el cambio climático que reunieron a líderes de más de cincuenta países.",
+      "english": "During last week there were important meetings about the environment and climate change that brought together leaders from more than fifty countries.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-035",
+      "native": "La relación entre las dos naciones mejoró considerablemente después de firmar un acuerdo comercial muy beneficioso para ambas economías.",
+      "english": "The relationship between the two nations improved considerably after signing a trade agreement very beneficial for both economies.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-036",
+      "native": "Tal vez sea mejor pensar bien las cosas antes de tomar una decisión que afecte a toda la empresa y sus empleados.",
+      "english": "Perhaps it's better to think things through before making a decision that affects the entire company and its employees.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-037",
+      "native": "Finalmente llegamos al punto donde todos estábamos de acuerdo sobre el futuro del proyecto, aunque nos tomó tres semanas de discusión intensa.",
+      "english": "We finally reached the point where everyone agreed about the project's future, although it took us three weeks of intense discussion.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-038",
+      "native": "El sistema federal tiene reglas diferentes para cada municipio, lo que a veces crea confusión entre los ciudadanos que se mudan de una región a otra.",
+      "english": "The federal system has different rules for each municipality, which sometimes creates confusion among citizens who move from one region to another.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-039",
+      "native": "Mi hija mayor trabaja en el sector privado, mientras que la menor estudia para entrar al gobierno como funcionaria pública.",
+      "english": "My older daughter works in the private sector, while the younger one is studying to enter government as a public official.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-040",
+      "native": "Lo que más me gusta de vivir aquí es la gente, la comida y la manera tan tranquila de vivir sin el estrés de la gran ciudad.",
+      "english": "What I love most about living here is the people, the food, and the peaceful way of life without the stress of the big city.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-041",
+      "native": "Normalmente el ministro de economía presenta el presupuesto nacional ante el congreso en el mes de octubre para que sea aprobado antes del nuevo año.",
+      "english": "Normally the finance minister presents the national budget before congress in October so it can be approved before the new year.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-042",
+      "native": "Seguimos esperando noticias sobre el resultado de las elecciones locales que se celebraron ayer con una participación histórica de la población.",
+      "english": "We are still waiting for news about the results of the local elections held yesterday with historic voter turnout.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-043",
+      "native": "El contrato entre las dos empresas incluye términos sobre producción, exportación, salarios y seguridad laboral que deben respetarse durante cinco años.",
+      "english": "The contract between the two companies includes terms about production, export, salaries, and labor safety that must be respected for five years.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-044",
+      "native": "Absolutamente nadie esperaba que el jugador más joven del equipo marcara el gol de la victoria en los últimos segundos del partido.",
+      "english": "Absolutely nobody expected the youngest player on the team to score the winning goal in the final seconds of the match.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-045",
+      "native": "Estoy completamente de acuerdo en que debemos mejorar la comunicación dentro de la organización para evitar errores costosos en el futuro.",
+      "english": "I completely agree that we must improve communication within the organization to avoid costly errors in the future.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-046",
+      "native": "Sin duda, la educación es la mejor inversión que una sociedad puede hacer en sus ciudadanos para garantizar un futuro más justo y desarrollado.",
+      "english": "Without doubt, education is the best investment a society can make in its citizens to guarantee a more just and developed future.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-047",
+      "native": "Los datos del sistema mostraron que el número de usuarios activos creció un veinte por ciento durante el último trimestre del año.",
+      "english": "System data showed that the number of active users grew twenty percent during the last quarter of the year.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-048",
+      "native": "Realmente no entiendo por qué algunas personas prefieren quedarse en casa cuando el sol brilla afuera y el día es perfecto para caminar.",
+      "english": "I really don't understand why some people prefer to stay home when the sun is shining outside and it's a perfect day for a walk.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-049",
+      "native": "Principalmente, el problema viene de la falta de recursos y la mala planificación del proyecto desde el inicio, algo que todos veíamos venir.",
+      "english": "Mainly, the problem comes from the lack of resources and poor project planning from the start, something we all saw coming.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "es-050",
+      "native": "Pronto llegará el momento en que tendremos que tomar decisiones difíciles sobre el futuro de nuestra región, y debemos estar preparados para eso.",
+      "english": "Soon the moment will come when we will have to make difficult decisions about the future of our region, and we must be ready for that.",
+      "phonetic": "",
+      "deck_name": "Spanish",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ]
+}

@@ -1,0 +1,1157 @@
+{
+  "language": "Russian",
+  "easy": [
+    {
+      "id": "ru-001",
+      "native": "Привет, как ты сегодня? Сегодня пятница и моя кошка едет на велосипеде.",
+      "english": "Hello, how are you today? Today is Friday and my cat is riding a bicycle.",
+      "phonetic": "privet kak ty segodnya segodnya pyatnitsa i moya koshka yedet na velosipede",
+      "deck_name": "Russian",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-002",
+      "native": "Я живу в большом городе и мой пёс гуляет со мной каждое утро.",
+      "english": "I live in a big city and my dog walks with me every morning.",
+      "phonetic": "ya zhivu v bolshom gorode i moy pyos gulyayet so mnoy kazhdoe utro",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-003",
+      "native": "Вчера мой друг ел очень острый суп в маленьком ресторане.",
+      "english": "Yesterday my friend ate very spicy soup in a small restaurant.",
+      "phonetic": "vchera moy drug yel ochen ostry sup v malenkim restorane",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-004",
+      "native": "Обезьяна учится играть на пианино в кофейне и люди слушают музыку.",
+      "english": "A monkey is learning to play piano in a café and people listen to the music.",
+      "phonetic": "obezyana uchitsya igrat na pianino v kofeyne i lyudi slushayut muzyku",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-005",
+      "native": "Новый ресторан продаёт огромные пельмени и люди говорят о мечтах.",
+      "english": "The new restaurant sells enormous dumplings and people talk about dreams.",
+      "phonetic": "novyy restoran prodayot ogromnye pelmeni i lyudi govoryat o mechtakh",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-006",
+      "native": "Учитель задаёт вопрос и студент отвечает в тихом классе.",
+      "english": "The teacher asks a question and the student answers in the quiet classroom.",
+      "phonetic": "uchitel zadayot vopros i student otvechayet v tikhom klasse",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-007",
+      "native": "Утром я пью кофе и вижу птиц которые летают над улицей.",
+      "english": "In the morning I drink coffee and see birds flying over the street.",
+      "phonetic": "utrom ya pyu kofe i vizhu ptits kotorye letayut nad ulitsei",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-008",
+      "native": "Ночью я смотрю на луну и звёзды и думаю о будущем.",
+      "english": "At night I look at the moon and stars and think about the future.",
+      "phonetic": "nochyu ya smotryu na lunu i zvyozdy i dumayu o budushchem",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-009",
+      "native": "На рынке я покупаю яблоки и бананы потому что они дешёвые.",
+      "english": "At the market I buy apples and bananas because they are cheap.",
+      "phonetic": "na rynke ya pokupayu yabloki i banany potomu chto oni deshyovye",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-010",
+      "native": "В городе водитель ждёт на дороге потому что движение медленное.",
+      "english": "In the city the driver waits on the road because traffic is slow.",
+      "phonetic": "v gorode voditel zhdyot na doroge potomu chto dvizhenie medlennoe",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d55fd96e-4e02-4d76-b209-be8bffc4d298",
+      "native": "Привет, меня зовут Иван.",
+      "english": "Hi, my name is Ivan.",
+      "phonetic": "privet, menya zovut Ivan.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "87324b5d-6549-476c-9e63-cd51295182dc",
+      "native": "Рад познакомиться с вами.",
+      "english": "Nice to meet you.",
+      "phonetic": "rad poznakomit'sya s vami.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3e6a8c92-fbd1-41bb-b38b-0a556bd6d433",
+      "native": "Как дела? Всё хорошо, спасибо.",
+      "english": "How are you? All good, thanks.",
+      "phonetic": "kak dela? vsyo khorosho, spasibo.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8b5c08e4-2a78-4b58-a1b8-4a7673479316",
+      "native": "До свидания, увидимся завтра.",
+      "english": "Goodbye, see you tomorrow.",
+      "phonetic": "do svidaniya, uvidimsya zavtra.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "42ad8fb1-bdcc-412b-a776-6b7c920c9e7d",
+      "native": "Как вас зовут?",
+      "english": "What is your name?",
+      "phonetic": "kak vas zovut?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "f7c5b810-c263-4dc7-9cbf-171124766b27",
+      "native": "У меня есть старший брат и младшая сестра.",
+      "english": "I have an older brother and a younger sister.",
+      "phonetic": "u menya yest' starshiy brat i mladshaya sestra.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ebc6216e-0ffa-4b92-b6c2-7cca312e5d02",
+      "native": "Мои родители живут в Москве.",
+      "english": "My parents live in Moscow.",
+      "phonetic": "moi roditeli zhivut v Moskve.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b7fe9f7e-ced6-42c1-922a-f8292fe2f00c",
+      "native": "Он мой лучший друг.",
+      "english": "He is my best friend.",
+      "phonetic": "on moy luchshiy drug.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1c31c7d9-d50f-4b03-b91d-bf48e35a637b",
+      "native": "Вся наша семья ужинает вместе.",
+      "english": "Our whole family has dinner together.",
+      "phonetic": "vsya nasha sem'ya uzhinayet vmeste.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "99383914-8238-4fd5-803e-0f71526ae318",
+      "native": "Дети играют в парке.",
+      "english": "The children are playing in the park.",
+      "phonetic": "deti igrayut v parke.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ],
+  "advanced": [
+    {
+      "id": "ru-001",
+      "native": "Привет, как ты сегодня? Сегодня пятница и моя кошка едет на велосипеде.",
+      "english": "Hello, how are you today? Today is Friday and my cat is riding a bicycle.",
+      "phonetic": "privet kak ty segodnya segodnya pyatnitsa i moya koshka yedet na velosipede",
+      "deck_name": "Russian",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-002",
+      "native": "Я живу в большом городе и мой пёс гуляет со мной каждое утро.",
+      "english": "I live in a big city and my dog walks with me every morning.",
+      "phonetic": "ya zhivu v bolshom gorode i moy pyos gulyayet so mnoy kazhdoe utro",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-003",
+      "native": "Вчера мой друг ел очень острый суп в маленьком ресторане.",
+      "english": "Yesterday my friend ate very spicy soup in a small restaurant.",
+      "phonetic": "vchera moy drug yel ochen ostry sup v malenkim restorane",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-004",
+      "native": "Обезьяна учится играть на пианино в кофейне и люди слушают музыку.",
+      "english": "A monkey is learning to play piano in a café and people listen to the music.",
+      "phonetic": "obezyana uchitsya igrat na pianino v kofeyne i lyudi slushayut muzyku",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-005",
+      "native": "Новый ресторан продаёт огромные пельмени и люди говорят о мечтах.",
+      "english": "The new restaurant sells enormous dumplings and people talk about dreams.",
+      "phonetic": "novyy restoran prodayot ogromnye pelmeni i lyudi govoryat o mechtakh",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-006",
+      "native": "Учитель задаёт вопрос и студент отвечает в тихом классе.",
+      "english": "The teacher asks a question and the student answers in the quiet classroom.",
+      "phonetic": "uchitel zadayot vopros i student otvechayet v tikhom klasse",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-007",
+      "native": "Утром я пью кофе и вижу птиц которые летают над улицей.",
+      "english": "In the morning I drink coffee and see birds flying over the street.",
+      "phonetic": "utrom ya pyu kofe i vizhu ptits kotorye letayut nad ulitsei",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-008",
+      "native": "Ночью я смотрю на луну и звёзды и думаю о будущем.",
+      "english": "At night I look at the moon and stars and think about the future.",
+      "phonetic": "nochyu ya smotryu na lunu i zvyozdy i dumayu o budushchem",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-009",
+      "native": "На рынке я покупаю яблоки и бананы потому что они дешёвые.",
+      "english": "At the market I buy apples and bananas because they are cheap.",
+      "phonetic": "na rynke ya pokupayu yabloki i banany potomu chto oni deshyovye",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ru-010",
+      "native": "В городе водитель ждёт на дороге потому что движение медленное.",
+      "english": "In the city the driver waits on the road because traffic is slow.",
+      "phonetic": "v gorode voditel zhdyot na doroge potomu chto dvizhenie medlennoe",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d55fd96e-4e02-4d76-b209-be8bffc4d298",
+      "native": "Привет, меня зовут Иван.",
+      "english": "Hi, my name is Ivan.",
+      "phonetic": "privet, menya zovut Ivan.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "87324b5d-6549-476c-9e63-cd51295182dc",
+      "native": "Рад познакомиться с вами.",
+      "english": "Nice to meet you.",
+      "phonetic": "rad poznakomit'sya s vami.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3e6a8c92-fbd1-41bb-b38b-0a556bd6d433",
+      "native": "Как дела? Всё хорошо, спасибо.",
+      "english": "How are you? All good, thanks.",
+      "phonetic": "kak dela? vsyo khorosho, spasibo.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8b5c08e4-2a78-4b58-a1b8-4a7673479316",
+      "native": "До свидания, увидимся завтра.",
+      "english": "Goodbye, see you tomorrow.",
+      "phonetic": "do svidaniya, uvidimsya zavtra.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "42ad8fb1-bdcc-412b-a776-6b7c920c9e7d",
+      "native": "Как вас зовут?",
+      "english": "What is your name?",
+      "phonetic": "kak vas zovut?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "f7c5b810-c263-4dc7-9cbf-171124766b27",
+      "native": "У меня есть старший брат и младшая сестра.",
+      "english": "I have an older brother and a younger sister.",
+      "phonetic": "u menya yest' starshiy brat i mladshaya sestra.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ebc6216e-0ffa-4b92-b6c2-7cca312e5d02",
+      "native": "Мои родители живут в Москве.",
+      "english": "My parents live in Moscow.",
+      "phonetic": "moi roditeli zhivut v Moskve.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b7fe9f7e-ced6-42c1-922a-f8292fe2f00c",
+      "native": "Он мой лучший друг.",
+      "english": "He is my best friend.",
+      "phonetic": "on moy luchshiy drug.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1c31c7d9-d50f-4b03-b91d-bf48e35a637b",
+      "native": "Вся наша семья ужинает вместе.",
+      "english": "Our whole family has dinner together.",
+      "phonetic": "vsya nasha sem'ya uzhinayet vmeste.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "99383914-8238-4fd5-803e-0f71526ae318",
+      "native": "Дети играют в парке.",
+      "english": "The children are playing in the park.",
+      "phonetic": "deti igrayut v parke.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "67699556-b208-4494-afb4-b4ac649fbe02",
+      "native": "Я люблю есть хлеб и суп.",
+      "english": "I like eating bread and soup.",
+      "phonetic": "ya lyublyu yest' khleb i sup.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "fc7d2a4f-3fd6-4fa8-8c6e-95f6f6394e90",
+      "native": "Это блюдо очень вкусное.",
+      "english": "This dish is very tasty.",
+      "phonetic": "eto blyudo ochen' vkusnoye.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3201ec51-b8eb-46a2-8db7-4e6410a6007a",
+      "native": "Пожалуйста, дайте мне стакан воды.",
+      "english": "Please give me a glass of water.",
+      "phonetic": "pozhaluysta, dayte mne stakan vody.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1d6d93e7-e281-445f-9be6-6fcb32e416c2",
+      "native": "Давайте пойдём в ресторан.",
+      "english": "Let's go to a restaurant.",
+      "phonetic": "davayte poydyom v restoran.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "909dcea8-dcf4-43b4-9d98-a47e5017c2e9",
+      "native": "Я каждое утро пью кофе.",
+      "english": "I drink coffee every morning.",
+      "phonetic": "ya kazhdeye utro p'yu kofe.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1962efc8-86ed-4deb-ad3f-082dc2165f85",
+      "native": "Ты наелся?",
+      "english": "Are you full?",
+      "phonetic": "ty nayelsya?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d79b9911-7b86-47cc-ab6c-4d07fbe46da3",
+      "native": "Фрукты здесь очень свежие.",
+      "english": "The fruit here is very fresh.",
+      "phonetic": "frukty zdes' ochen' svexhiye.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6b0fad87-6628-4c5a-b234-56500cdb8374",
+      "native": "Я не ем острую еду.",
+      "english": "I don't eat spicy food.",
+      "phonetic": "ya ne yem ostroyu yedu.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b1eb1dd7-9f13-42b9-a90e-17dc4aa4f533",
+      "native": "Который сейчас час?",
+      "english": "What time is it now?",
+      "phonetic": "kotoryy seychas chas?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d8715084-c740-49de-9cb5-2339c4916381",
+      "native": "Какой сегодня день недели?",
+      "english": "What day of the week is today?",
+      "phonetic": "kakoy segodnya den' nedeli?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "9f4a3e9a-ce8f-415d-8a38-76bcef6742d7",
+      "native": "Завтра утром у меня встреча.",
+      "english": "I have a meeting tomorrow morning.",
+      "phonetic": "zavtra utrom u menya vstrecha.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "25796151-9cf5-465a-848d-906e76c57e53",
+      "native": "В прошлом месяце я был в Санкт-Петербурге.",
+      "english": "Last month I was in Saint Petersburg.",
+      "phonetic": "v proshlom mesyatse ya byl v Sankt-Peterburge.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "adc9187f-0edf-4b9c-ad9d-37689839c60c",
+      "native": "Он ложится спать каждый вечер в десять часов.",
+      "english": "He goes to sleep at 10 o'clock every evening.",
+      "phonetic": "on lozhitsya spat' kazhdyy vecher v desyat' chasov.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "edec90c1-acaa-494b-ae5c-1456f62b655e",
+      "native": "Новый год — самый важный праздник в России.",
+      "english": "New Year is the most important holiday in Russia.",
+      "phonetic": "Novyy god — samyy vazhnyy prazdnik v Rossii.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d08637cf-6c77-4321-b0dd-0cfe4811d4ab",
+      "native": "Где находится школа?",
+      "english": "Where is the school?",
+      "phonetic": "gde nakhoditsya shkola?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "570afdd6-3768-4933-a427-7c87e0bfd910",
+      "native": "Как добраться отсюда до вокзала?",
+      "english": "How do I get from here to the train station?",
+      "phonetic": "kak dobrat'sya otsyuda do vokzala?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "eb3ec828-60bf-4d3e-86c9-dad00e726763",
+      "native": "Я живу в центре Москвы.",
+      "english": "I live in the center of Moscow.",
+      "phonetic": "ya zhivu v tsentre Moskvy.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "cd869087-f4d6-4353-acd8-a20e4b2b9827",
+      "native": "Пожалуйста, поверните направо на следующем перекрёстке.",
+      "english": "Please turn right at the next intersection.",
+      "phonetic": "pozhaluysta, poverníte napravo na sleduyushchem perekyostke.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "2ac19b99-dd68-4caf-83d8-a0ec3f9f8fe2",
+      "native": "Магазин находится в конце этой улицы.",
+      "english": "The store is at the end of this street.",
+      "phonetic": "magazin nakhoditsya v kontse etoy ulitsy.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7e6f9ef0-5707-4620-b9a5-2b9716cc0e5a",
+      "native": "Библиотека рядом со школой.",
+      "english": "The library is next to the school.",
+      "phonetic": "biblioteka ryadom so shkoloy.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d6380a93-182d-4375-805c-537b2ec7fffb",
+      "native": "Сколько стоит эта рубашка?",
+      "english": "How much does this shirt cost?",
+      "phonetic": "skol'ko stoit eta rubashka?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "10c57439-63e5-4d4e-8c8a-7de22262efb1",
+      "native": "Слишком дорого. Можете сделать дешевле?",
+      "english": "Too expensive. Can you make it cheaper?",
+      "phonetic": "slishkom dorogo. Mozhete sdelat' deshevle?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1ec32afc-5810-4fb4-b638-3e048ebcf190",
+      "native": "Я хочу купить два килограмма яблок.",
+      "english": "I want to buy two kilograms of apples.",
+      "phonetic": "ya khochu kupit' dva kilogramma yablok.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "c031a1a9-80c0-4783-92e2-94326fb193ae",
+      "native": "Вы принимаете кредитные карты?",
+      "english": "Do you accept credit cards?",
+      "phonetic": "vy prinimaete kreditnye karty?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6f6242a3-0d8b-4989-b0ee-27ab4f9978e5",
+      "native": "Пожалуйста, дайте мне чек.",
+      "english": "Please give me a receipt.",
+      "phonetic": "pozhaluysta, dayte mne chek.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3a84318d-55c9-42c2-be08-d3a119b56c50",
+      "native": "Я работаю в технологической компании.",
+      "english": "I work at a technology company.",
+      "phonetic": "ya rabotayu v tekhnologicheskoy kompanii.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "a66abfb3-6604-4f1f-bb12-03681ad34782",
+      "native": "Он каждый день учит русский язык по два часа.",
+      "english": "He studies Russian for two hours every day.",
+      "phonetic": "on kazhdyy den' uchit russkiy yazyk po dva chasa.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d8a8b9be-b7a7-48d3-8221-99c1e5b6a02e",
+      "native": "Мне нужно закончить этот отчёт.",
+      "english": "I need to complete this report.",
+      "phonetic": "mne nuzhno zakonchit' etot otchyot.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7c46d3e6-45db-4edf-92ac-4218e0e95e84",
+      "native": "В следующем месяце мне предстоит экзамен.",
+      "english": "I have an exam next month.",
+      "phonetic": "v sleduyushchem mesyatse mne predstoit ekzamen.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "21abc8f3-21ad-4a78-83d6-4099e50ca5b8",
+      "native": "Этот проект трудный, но очень интересный.",
+      "english": "This project is difficult but very interesting.",
+      "phonetic": "etot proyekt trudnyy, no ochen' interesnyy.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6af9fbd1-5c75-4847-a5cb-2d4d6f5b23dc",
+      "native": "Мы проводим встречи для обсуждения этого вопроса.",
+      "english": "We hold meetings to discuss this issue.",
+      "phonetic": "my provodim vstrechi dlya obsuzhdeniya etogo voprosa.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "c31ffc69-7fa2-4aee-b32b-48d6000babb1",
+      "native": "Он очень опытный учитель.",
+      "english": "He is a very experienced teacher.",
+      "phonetic": "on ochen' opytnyy uchitel'.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "69117f55-7b72-4300-a9c6-e29215350135",
+      "native": "Я подал заявление в три университета.",
+      "english": "I applied to three universities.",
+      "phonetic": "ya podal zayavleniye v tri universiteta.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "112d39ba-fe1a-4dc1-bebe-a4c61467e44a",
+      "native": "Я езжу на работу на метро.",
+      "english": "I take the metro to work.",
+      "phonetic": "ya yezzhu na rabotu na metro.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "c3bfb64d-5301-47a3-aee7-b695231b2148",
+      "native": "Самолёт опоздал на два часа.",
+      "english": "The plane was delayed by two hours.",
+      "phonetic": "samolyot opozdal na dva chasa.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8c2cb336-edee-4e9f-9afe-82c24e61bb2b",
+      "native": "Мне нужно купить билет до Санкт-Петербурга.",
+      "english": "I need to buy a ticket to Saint Petersburg.",
+      "phonetic": "mne nuzhno kupit' bilet do Sankt-Peterburga.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "520e12b6-fe3a-40ff-b440-0b5b20ac577d",
+      "native": "Скажите, есть ли здесь автобусная остановка?",
+      "english": "Is there a bus stop here?",
+      "phonetic": "skazhite, yest' li zdes' avtobusnaya ostanovka?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "e1a98f8a-c692-49b0-a5fe-ad0a618681c8",
+      "native": "Такси намного дороже метро.",
+      "english": "Taxis are much more expensive than the metro.",
+      "phonetic": "taksi namnogo dorozhe metro.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "20e409cb-0b2f-4963-9b17-7622c98758ad",
+      "native": "Сегодня идёт дождь, не забудьте взять зонтик.",
+      "english": "It's raining today, don't forget to take an umbrella.",
+      "phonetic": "segodnya idyot dozhd', ne zabudte vzyat' zontik.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "0a2b3f53-cd68-471b-92a1-4f8ee5ebef4e",
+      "native": "Зимой в Москве очень холодно.",
+      "english": "Winter in Moscow is very cold.",
+      "phonetic": "zimoy v Moskve ochen' kholodno.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "42e87db4-b9aa-4826-a807-fb788ac47421",
+      "native": "Этим летом особенно жарко.",
+      "english": "This summer is especially hot.",
+      "phonetic": "etim letom osobenno zharko.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "da476a79-8587-4018-90ff-32d88d55777c",
+      "native": "Я люблю гулять у моря.",
+      "english": "I like walking by the sea.",
+      "phonetic": "ya lyublyu gulyat' u morya.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "cc6959d4-4a59-4b93-a3b9-12f948dc4f04",
+      "native": "Вид с горы очень красивый.",
+      "english": "The view from the mountain is very beautiful.",
+      "phonetic": "vid s gory ochen' krasivyy.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5b642f7e-e598-4b31-a10e-beb7a40639b3",
+      "native": "У меня болит голова, мне нужно отдохнуть.",
+      "english": "I have a headache and need to rest.",
+      "phonetic": "u menya bolit golova, mne nuzhno otdokhnut'.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6e21f740-f257-49eb-8931-49db7be19952",
+      "native": "Врач сказал, что мне нужно пить больше воды.",
+      "english": "The doctor said I need to drink more water.",
+      "phonetic": "vrach skazal, chto mne nuzhno pit' bol'she vody.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ae240203-e09f-4384-bf6f-2c45e88334b5",
+      "native": "Я бегаю каждое утро для поддержания формы.",
+      "english": "I run every morning to stay in shape.",
+      "phonetic": "ya begayu kazhdeye utro dlya podderzhania formy.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "40581a91-bab3-43e5-a321-abf812413778",
+      "native": "Важно вести здоровый образ жизни.",
+      "english": "It's important to maintain a healthy lifestyle.",
+      "phonetic": "vazhno vesti zdorovyy obraz zhizni.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "9280df10-e56c-489a-b869-73f368bcf913",
+      "native": "Он заболел и сегодня не может прийти на работу.",
+      "english": "He is sick and can't come to work today.",
+      "phonetic": "on zabolel i segodnya ne mozhet priyti na rabotu.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d8fceb1d-74bb-41f0-90f4-8452f27d9698",
+      "native": "Вам необходимо проходить медосмотр каждый год.",
+      "english": "You need to have a medical check-up every year.",
+      "phonetic": "vam neobkhodimo prokhodit' medosmotr kazhdyy god.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "2c469fbd-a9fe-4f3a-9c96-0838e6f83b8a",
+      "native": "Какой у вас номер телефона?",
+      "english": "What is your phone number?",
+      "phonetic": "kakoy u vas nomer telefona?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "f5d7836a-6212-4f8e-bbd9-e5105f5aa408",
+      "native": "Я пользуюсь телефоном, чтобы смотреть карты.",
+      "english": "I use my phone to look at maps.",
+      "phonetic": "ya pol'zuyus' telefonom, chtoby smotret' karty.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7d88ff9b-bfd3-4aa4-97f8-f7025a8ebebf",
+      "native": "Пожалуйста, напишите мне по электронной почте.",
+      "english": "Please write to me by email.",
+      "phonetic": "pozhaluysta, napishite mne po elektronnoy pochte.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "af4d249d-91bf-44b5-a256-1150777676fc",
+      "native": "Интернет изменил нашу жизнь.",
+      "english": "The internet has changed our lives.",
+      "phonetic": "internet izmenil nashu zhizn'.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "05a80174-dcda-4eac-8cb8-ba43a3d15193",
+      "native": "Это приложение очень простое в использовании.",
+      "english": "This app is very easy to use.",
+      "phonetic": "eto prilozheniye ochen' prostoye v ispol'zovanii.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "62c9795b-06ab-49a2-94a8-fe3931d3a8db",
+      "native": "Я думаю, что это хорошая идея.",
+      "english": "I think this is a good idea.",
+      "phonetic": "ya dumayu, chto eto khoroshaya ideya.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d43b1a16-b839-4a69-ae7f-19e6b794e088",
+      "native": "Он очень рад этому событию.",
+      "english": "He is very happy about this event.",
+      "phonetic": "on ochen' rad etomu sobytiyu.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3ac0bd56-35eb-496d-9de9-3b0c51e88e0c",
+      "native": "Я не согласен с вашей точкой зрения.",
+      "english": "I don't agree with your point of view.",
+      "phonetic": "ya ne soglasen s vashey tochkoy zreniya.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "bf0be49a-ed44-458f-8227-83dfed95ec5f",
+      "native": "Этот фильм меня очень растрогал.",
+      "english": "This film moved me deeply.",
+      "phonetic": "etot fil'm menya ochen' rastrogal.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3d5eb529-e8d4-4465-a619-8a309b04bb08",
+      "native": "Хотя это трудно, мы должны продолжать стараться.",
+      "english": "Although it's difficult, we must keep trying.",
+      "phonetic": "khotya eto trudno, my dolzhny prodolzhat' starat'sya.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "796eb7f9-b70c-406d-8339-e80c3c3c4094",
+      "native": "Я очень интересуюсь историей и культурой России.",
+      "english": "I'm very interested in the history and culture of Russia.",
+      "phonetic": "ya ochen' interesuyus' istoriey i kul'turoy Rossii.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7c9d8562-2eb0-485f-a65e-7c940be16b43",
+      "native": "Этот намного больше того.",
+      "english": "This one is much bigger than that one.",
+      "phonetic": "etot namnogo bol'she togo.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5dd1e233-ade7-4e95-a9fa-06a691531e48",
+      "native": "Россия — самая большая страна в мире.",
+      "english": "Russia is the largest country in the world.",
+      "phonetic": "Rossiya — samaya bol'shaya strana v mire.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8653c86f-7452-487d-befd-c0920fb95c67",
+      "native": "У меня осталось совсем мало времени.",
+      "english": "I have very little time left.",
+      "phonetic": "u menya ostalos' sovsem malo vremeni.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "20728c97-6d82-4276-8045-87f9706c2c5f",
+      "native": "Его уровень русского намного выше моего.",
+      "english": "His Russian level is much higher than mine.",
+      "phonetic": "yego uroven' russkogo namnogo vyshe moyego.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3e2af0ef-6b61-4ba4-929d-4eb88a7eeb75",
+      "native": "Пожалуйста, говорите чуть медленнее.",
+      "english": "Please speak a little more slowly.",
+      "phonetic": "pozhaluysta, govorite chut' medlenneye.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "2f40ffc5-d930-42db-b221-89a838ecd771",
+      "native": "Извините, я не понимаю.",
+      "english": "Sorry, I don't understand.",
+      "phonetic": "izvinite, ya ne ponimayu.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "a2dcb9aa-ab5c-466c-b344-7ccfd50d2018",
+      "native": "Пожалуйста, помогите мне.",
+      "english": "Please help me.",
+      "phonetic": "pozhaluysta, pomogite mne.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "c0882940-5983-4892-91c7-4c920090e77a",
+      "native": "Без проблем, я сделаю это.",
+      "english": "No problem, I'll do it.",
+      "phonetic": "bez problem, ya sdelayu eto.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b25afe67-33c5-42e7-83b4-eb4ec781de90",
+      "native": "Не могли бы вы повторить?",
+      "english": "Could you repeat that?",
+      "phonetic": "ne mogli by vy povtorit'?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "9dccf083-ef14-4e66-9602-e0eba7aa7103",
+      "native": "Я не понимаю, что вы говорите.",
+      "english": "I don't understand what you're saying.",
+      "phonetic": "ya ne ponimayu, chto vy govorite.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "61fb04b5-ba91-4bef-9d8e-9b346e19071e",
+      "native": "Это дело очень сложное.",
+      "english": "This matter is very complicated.",
+      "phonetic": "eto delo ochen' slozhnoye.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5fb66805-567d-4620-9890-255f7d4cc721",
+      "native": "Вы готовы?",
+      "english": "Are you ready?",
+      "phonetic": "vy gotovy?",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "0d2067c6-47f2-4697-8a1e-66fbc46d25a1",
+      "native": "Всё наладится.",
+      "english": "Everything will work out.",
+      "phonetic": "vsyo naladitsya.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "330d7d09-5a1d-45c7-9e5c-3c756aeed8ba",
+      "native": "Позвольте мне подумать.",
+      "english": "Please let me think about it.",
+      "phonetic": "pozvolte mne podumat'.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "566020b5-ad2b-434c-9243-a6183082ccf4",
+      "native": "Это мой первый визит в Россию.",
+      "english": "This is my first visit to Russia.",
+      "phonetic": "eto moy pervyy vizit v Rossiyu.",
+      "deck_name": "Russian",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ]
+}

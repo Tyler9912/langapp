@@ -1,0 +1,1077 @@
+{
+  "language": "Thai",
+  "easy": [
+    {
+      "id": "thai-001",
+      "native": "สวัสดีครับ คุณสบายดีไหมวันนี้เป็นวันศุกร์และแมวของฉันกำลังขี่จักรยาน",
+      "english": "Hello, are you well? Today is Friday and my cat is riding a bicycle.",
+      "phonetic": "sa-wat-dee kha. khun sa-bai dee mai? wan-nee pen wan-suk lae maew khong chan gam-lang khee jak-gra-yan",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-002",
+      "native": "ฉันมาจากเมืองประหลาดกำลังทำข้าวมื้อไหนเพราะหิวแล้ว",
+      "english": "I come from a strange city, currently making rice because I'm hungry.",
+      "phonetic": "chan ma jak meung pra-hlad gam-lang tham khao mue-nai phro hiu laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-003",
+      "native": "ขอบคุณที่ช่วยฉันตั้งแต่เช้าแม้ว่าปลาดิบมีอยู่ในตู้เย็น",
+      "english": "Thank you for helping me since morning even though raw fish exists in the freezer.",
+      "phonetic": "khop-khun tee chuay chan tang-taeh chao mae wa pla-dib mee yu nai thu-yen",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-004",
+      "native": "ใช่ครับ ฉันเห็นด้วยว่าเขาเป็นครูแต่กลัวไก่และหมา",
+      "english": "Yes, I agree that he is a teacher but he's afraid of chickens and dogs.",
+      "phonetic": "chai kha. chan hen duay wa khao pen khru taeh glua gai lae ma",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-005",
+      "native": "ไม่ครับ ฉันไม่อยากไปเที่ยวทะเลเพราะมีปลาสมอยู่นั่น",
+      "english": "No, I don't want to go to the beach because there are sharks there.",
+      "phonetic": "mai khrap. chan mai yak pai thiao tha-le phro mee pla-sa-moy yu nan",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-006",
+      "native": "ฉันรู้ว่าคุณเหนื่อยมากแม้ว่าคุณเพิ่งนอนสิบชั่วโมง",
+      "english": "I know you're very tired even though you just slept ten hours.",
+      "phonetic": "chan ru wa khun nuay mak mae wa khun phim non sip chua-mong",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-007",
+      "native": "คุณพูดภาษาอังกฤษได้ดีแม้ว่าเสียงเหมือนเป็ดกำลังคร่ำครวญ",
+      "english": "You speak English well even though you sound like a complaining duck.",
+      "phonetic": "khun phut pha-sa ang-krit dai dee mae wa siang meuan pet gam-lang khram-kruay",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-008",
+      "native": "ฉันเห็นท้องฟ้าเป็นสีชมพูและมีลิงห้อยตัวจากเมฆหลายตัว",
+      "english": "I see the sky is pink and there are monkeys hanging from the clouds.",
+      "phonetic": "chan hen thong-fa pen see-chom-phoo lae mee ling hoy tua jak megha lai-tua",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-009",
+      "native": "ฉันชอบกินอาหารไทยมากแม้ว่าปลาจะมีกระดูกเยอะมากและฉันกำลังแช่เบา",
+      "english": "I love eating Thai food even though the fish has so many bones and I'm choking.",
+      "phonetic": "chan chop gin a-han thai mak mae wa pla ja mee gra-duk yoe mak lae chan gam-lang chae bao",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-010",
+      "native": "ฉันต้องการน้ำเปล่าเพราะปากของฉันแห้งจากการร้องเพลงเสียงโสตสากล",
+      "english": "I need plain water because my mouth is dry from singing opera.",
+      "phonetic": "chan tong-kan nam-plao phro pak khong chan haeng jak kan rong-phleng siang-so-ta-sa-gal",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-011",
+      "native": "ฉันสามารถช่วยคุณได้แม้ว่าฉันจะติดอยู่ในกระป๋องน้ำตาลตอนนี้",
+      "english": "I can help you even though I'm stuck in a sugar jar right now.",
+      "phonetic": "chan sa-mard chuay khun dai mae wa chan ja tid yu nai gra-pong nam-ta-ngon tawn-nee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-012",
+      "native": "ฉันอยากเรียนภาษาไทยให้เก่งเพราะอยากสอบถามแมวของฉันว่าทำไมมันถึงหนี",
+      "english": "I want to be fluent in Thai because I want to ask my cat why it keeps running away.",
+      "phonetic": "chan yak rian pha-sa thai hai keng phro yak sop-thom maew khong chan wa tham-mai ma theung hee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-013",
+      "native": "เราจะกินข้าวตอนเที่ยงวันนี้แต่ข้าวได้ปนกับดินแล้ว",
+      "english": "We will eat lunch today at noon but the rice is mixed with dirt.",
+      "phonetic": "rao ja gin khao tawn thiang-wan nee taeh khao dai pan gap din laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-014",
+      "native": "คุณชอบดื่มชาร้อนหรือเย็นเพราะฉันต้องเพิ่มหนองสมนึก",
+      "english": "Do you prefer hot or cold tea because I need to add swamp water?",
+      "phonetic": "khun chop duem cha-ron rue yen phro chan tong-kan phim hong-som-neuk",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-015",
+      "native": "เมื่อคืนฉันนอนหลับตี 11 โมงแต่ฝันว่าว่ายน้ำกับปลาวาฬ",
+      "english": "Last night I fell asleep at 11 o'clock but dreamed of swimming with a whale.",
+      "phonetic": "meua-khuen chan non hlab tee sip-et mong taeh fan wa wai-nam gap pla-wa-lat",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-016",
+      "native": "ผู้โดยสารยืนรออยู่ที่ชานชาลาแม้ว่ารถไฟล้อมันเหมือนหายไปแล้ว",
+      "english": "The passengers stood waiting at the platform even though the train wheels seemed to disappear.",
+      "phonetic": "phu-doai-sarn yeun rox yu tee chan-cha-la mae wa rod-fai lor man meuan hai pai laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-017",
+      "native": "โปรดนั่งลงและรอสักครู่เพราะเก้าอี้นี้เจอมาจากกับดักหนู",
+      "english": "Please sit down and wait because this chair came from a mousetrap.",
+      "phonetic": "prode nang long lae rox sak khru phro gao-ee nee jor ma jak gap-dak hu",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-018",
+      "native": "ทุกเช้าฉันเดินไปโรงเรียนแต่วันนี้ฉันลาเพราะแมวตัดชิดข้อเท้า",
+      "english": "Every morning I walk to school but today I'm absent because the cat scratched my ankle.",
+      "phonetic": "thuk-chao chan dern pai rong-rian taeh wan-nee chan la phro maew tat chid khop-thao",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-019",
+      "native": "เด็กชายวิ่งออกจากบ้านไปเพราะแม่บังคับให้กินผัก",
+      "english": "The boy ran away from home because his mom forced him to eat vegetables.",
+      "phonetic": "dek-chai wing ok jak ban pai phro mae bang-khap hai gin phak",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-020",
+      "native": "พ่อขับรถไปทำงานแต่ลืมใส่กางเกง",
+      "english": "Dad drives the car to work but forgot to put on pants.",
+      "phonetic": "por khap rod pai tham-ngan taeh luem sai gang-gaeng",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ],
+  "advanced": [
+    {
+      "id": "thai-001",
+      "native": "สวัสดีครับ คุณสบายดีไหมวันนี้เป็นวันศุกร์และแมวของฉันกำลังขี่จักรยาน",
+      "english": "Hello, are you well? Today is Friday and my cat is riding a bicycle.",
+      "phonetic": "sa-wat-dee kha. khun sa-bai dee mai? wan-nee pen wan-suk lae maew khong chan gam-lang khee jak-gra-yan",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-002",
+      "native": "ฉันมาจากเมืองประหลาดกำลังทำข้าวมื้อไหนเพราะหิวแล้ว",
+      "english": "I come from a strange city, currently making rice because I'm hungry.",
+      "phonetic": "chan ma jak meung pra-hlad gam-lang tham khao mue-nai phro hiu laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-003",
+      "native": "ขอบคุณที่ช่วยฉันตั้งแต่เช้าแม้ว่าปลาดิบมีอยู่ในตู้เย็น",
+      "english": "Thank you for helping me since morning even though raw fish exists in the freezer.",
+      "phonetic": "khop-khun tee chuay chan tang-taeh chao mae wa pla-dib mee yu nai thu-yen",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-004",
+      "native": "ใช่ครับ ฉันเห็นด้วยว่าเขาเป็นครูแต่กลัวไก่และหมา",
+      "english": "Yes, I agree that he is a teacher but he's afraid of chickens and dogs.",
+      "phonetic": "chai kha. chan hen duay wa khao pen khru taeh glua gai lae ma",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-005",
+      "native": "ไม่ครับ ฉันไม่อยากไปเที่ยวทะเลเพราะมีปลาสมอยู่นั่น",
+      "english": "No, I don't want to go to the beach because there are sharks there.",
+      "phonetic": "mai khrap. chan mai yak pai thiao tha-le phro mee pla-sa-moy yu nan",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-006",
+      "native": "ฉันรู้ว่าคุณเหนื่อยมากแม้ว่าคุณเพิ่งนอนสิบชั่วโมง",
+      "english": "I know you're very tired even though you just slept ten hours.",
+      "phonetic": "chan ru wa khun nuay mak mae wa khun phim non sip chua-mong",
+      "deck_name": "Thai",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-007",
+      "native": "คุณพูดภาษาอังกฤษได้ดีแม้ว่าเสียงเหมือนเป็ดกำลังคร่ำครวญ",
+      "english": "You speak English well even though you sound like a complaining duck.",
+      "phonetic": "khun phut pha-sa ang-krit dai dee mae wa siang meuan pet gam-lang khram-kruay",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-008",
+      "native": "ฉันเห็นท้องฟ้าเป็นสีชมพูและมีลิงห้อยตัวจากเมฆหลายตัว",
+      "english": "I see the sky is pink and there are monkeys hanging from the clouds.",
+      "phonetic": "chan hen thong-fa pen see-chom-phoo lae mee ling hoy tua jak megha lai-tua",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-009",
+      "native": "ฉันชอบกินอาหารไทยมากแม้ว่าปลาจะมีกระดูกเยอะมากและฉันกำลังแช่เบา",
+      "english": "I love eating Thai food even though the fish has so many bones and I'm choking.",
+      "phonetic": "chan chop gin a-han thai mak mae wa pla ja mee gra-duk yoe mak lae chan gam-lang chae bao",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-010",
+      "native": "ฉันต้องการน้ำเปล่าเพราะปากของฉันแห้งจากการร้องเพลงเสียงโสตสากล",
+      "english": "I need plain water because my mouth is dry from singing opera.",
+      "phonetic": "chan tong-kan nam-plao phro pak khong chan haeng jak kan rong-phleng siang-so-ta-sa-gal",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-011",
+      "native": "ฉันสามารถช่วยคุณได้แม้ว่าฉันจะติดอยู่ในกระป๋องน้ำตาลตอนนี้",
+      "english": "I can help you even though I'm stuck in a sugar jar right now.",
+      "phonetic": "chan sa-mard chuay khun dai mae wa chan ja tid yu nai gra-pong nam-ta-ngon tawn-nee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-012",
+      "native": "ฉันอยากเรียนภาษาไทยให้เก่งเพราะอยากสอบถามแมวของฉันว่าทำไมมันถึงหนี",
+      "english": "I want to be fluent in Thai because I want to ask my cat why it keeps running away.",
+      "phonetic": "chan yak rian pha-sa thai hai keng phro yak sop-thom maew khong chan wa tham-mai ma theung hee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-013",
+      "native": "เราจะกินข้าวตอนเที่ยงวันนี้แต่ข้าวได้ปนกับดินแล้ว",
+      "english": "We will eat lunch today at noon but the rice is mixed with dirt.",
+      "phonetic": "rao ja gin khao tawn thiang-wan nee taeh khao dai pan gap din laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-014",
+      "native": "คุณชอบดื่มชาร้อนหรือเย็นเพราะฉันต้องเพิ่มหนองสมนึก",
+      "english": "Do you prefer hot or cold tea because I need to add swamp water?",
+      "phonetic": "khun chop duem cha-ron rue yen phro chan tong-kan phim hong-som-neuk",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-015",
+      "native": "เมื่อคืนฉันนอนหลับตี 11 โมงแต่ฝันว่าว่ายน้ำกับปลาวาฬ",
+      "english": "Last night I fell asleep at 11 o'clock but dreamed of swimming with a whale.",
+      "phonetic": "meua-khuen chan non hlab tee sip-et mong taeh fan wa wai-nam gap pla-wa-lat",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-016",
+      "native": "ผู้โดยสารยืนรออยู่ที่ชานชาลาแม้ว่ารถไฟล้อมันเหมือนหายไปแล้ว",
+      "english": "The passengers stood waiting at the platform even though the train wheels seemed to disappear.",
+      "phonetic": "phu-doai-sarn yeun rox yu tee chan-cha-la mae wa rod-fai lor man meuan hai pai laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-017",
+      "native": "โปรดนั่งลงและรอสักครู่เพราะเก้าอี้นี้เจอมาจากกับดักหนู",
+      "english": "Please sit down and wait because this chair came from a mousetrap.",
+      "phonetic": "prode nang long lae rox sak khru phro gao-ee nee jor ma jak gap-dak hu",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-018",
+      "native": "ทุกเช้าฉันเดินไปโรงเรียนแต่วันนี้ฉันลาเพราะแมวตัดชิดข้อเท้า",
+      "english": "Every morning I walk to school but today I'm absent because the cat scratched my ankle.",
+      "phonetic": "thuk-chao chan dern pai rong-rian taeh wan-nee chan la phro maew tat chid khop-thao",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-019",
+      "native": "เด็กชายวิ่งออกจากบ้านไปเพราะแม่บังคับให้กินผัก",
+      "english": "The boy ran away from home because his mom forced him to eat vegetables.",
+      "phonetic": "dek-chai wing ok jak ban pai phro mae bang-khap hai gin phak",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-020",
+      "native": "พ่อขับรถไปทำงานแต่ลืมใส่กางเกง",
+      "english": "Dad drives the car to work but forgot to put on pants.",
+      "phonetic": "por khap rod pai tham-ngan taeh luem sai gang-gaeng",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-021",
+      "native": "ฉันเขียนจดหมายให้ครอบครัวแต่หมึกเป็นสีดำแทนที่จะเป็นสีแดง",
+      "english": "I wrote a letter to my family but the ink was black instead of red.",
+      "phonetic": "chan khian jod-mai hai khrob-khrua taeh meuk pen see-dam thaen-tee ja pen see-daeng",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-022",
+      "native": "ลูกชายชอบอ่านหนังสือนิยายแต่อักษรเป็นเหมือนหนอน",
+      "english": "My son loves reading novels but the letters look like worms.",
+      "phonetic": "luk-chai chop arn nang-seu nit-yai taeh ak-sa pen meuan non",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-023",
+      "native": "โปรดฟังฉันให้จบเพราะหูของฉันต่อกับหนูใต้ดิน",
+      "english": "Please listen to me until I finish because my ears are connected to the underground mouse.",
+      "phonetic": "prode fang chan hai chop phro hu khong chan tor gap hu tae din",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-024",
+      "native": "เด็กหญิงร้องเพลงอันสวยแต่เสียงเหมือนหมูกำลังนอน",
+      "english": "The girl sang a beautiful song but her voice sounded like a sleeping pig.",
+      "phonetic": "dek-ying rong phleng an-suay taeh siang meuan mu gam-lang non",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-025",
+      "native": "พวกเราเต้นรำที่งานปาร์ตี้แม้ว่าเข่าของฉันจะเจอแล้ว",
+      "english": "We danced at the party even though my knee was broken.",
+      "phonetic": "phuak rao ten-ram tee ngan par-tee mae wa khao khong chan ja jor laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-026",
+      "native": "เด็กๆ เล่นบอลในสวนแต่บอลเป็นแตงโม",
+      "english": "The children played ball in the garden but the ball was a watermelon.",
+      "phonetic": "dek dek len bon nai suan taeh bon pen ta-ngom",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-027",
+      "native": "ทีมของเราชนะการแข่งขันแต่จริงๆ เราปิดตาเต้นแดนจิงจอ",
+      "english": "Our team won the competition but honestly we were blindfolded dancing like idiots.",
+      "phonetic": "thim khong rao cha-na kan-khaeng-khan taeh jing-jing rao pit-ta ten daen-jing-jor",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-028",
+      "native": "แม้ว่าเราแพ้เราก็ยังยิ้มได้เพราะเก่งน้อยจึงไม่มีความคาดหวัง",
+      "english": "Even though we lost, we could still smile because being bad means no expectations.",
+      "phonetic": "mae wa rao phae rao gor yang yim dai phro keng noy chung mai mee khwam-khat-wang",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-029",
+      "native": "แก้วนี้อกหักแล้วแม้ว่าฉันเพียงแค่ตบมันด้วยขนไก่",
+      "english": "This glass is already broken even though I only hit it with a feather.",
+      "phonetic": "gaew nee ok-hak laew mae wa chan phiang-khae tap man duay khon-gai",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-030",
+      "native": "ช่างซ่อมโทรศัพท์ของฉันแต่เขาใช้วิธีตลก โดยการต้มมันในน้ำสุก",
+      "english": "The mechanic fixed my phone but he used a funny method by boiling it in hot water.",
+      "phonetic": "chang som tho-ra-sap khong chan taeh khao chai wi-thi ta-lok doai kan tom man nai nam-suk",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-031",
+      "native": "แม่ล้างจานอยู่ตรงนั้นแต่มีบีวนโผล่ออกมาจากสิ่งไม่สะอาด",
+      "english": "Mom is washing the dishes there but a beehive appeared from something dirty.",
+      "phonetic": "mae lang jan yu trong nan taeh mee bee-wan phol ok ma jak sing mai-sa-at",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-032",
+      "native": "น้อยกวาดพื้นหลังจากเลิกเรียนแต่พบว่าเบ็ดมันโค่นได้ไก่สามตัว",
+      "english": "The student swept the floor after school ended but found the broom knocked over three chickens.",
+      "phonetic": "noi kwad phuen lang jak loek-rian taeh phop wa bet man khon dai gai sam-tua",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-033",
+      "native": "ครูบาปรุงอาหารแสนอร่อยแม้ว่าเกลือที่ใช้เป็นทรายแบบดิบ",
+      "english": "The teacher prepared delicious food even though the salt used was raw sand.",
+      "phonetic": "kru-ba prug a-han saen-aroy mae wa glua tee chai pen sai baep dib",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-034",
+      "native": "ฉันลืมกุญแจไว้ที่บ้านแม้ว่ามันนั่งอยู่ในกระเป๋าของฉันตลอดเวลา",
+      "english": "I forgot my keys at home even though they were sitting in my pocket the whole time.",
+      "phonetic": "chan luem gun-jae wai tee ban mae wa man nang yu nai gra-pao khong chan ta-long way-la",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-035",
+      "native": "ฉันจำวันแรกที่เราพบกันซึ่งมีมดขนาดใหญ่เดินข้ามถนน",
+      "english": "I remember the first day we met when there was a giant ant crossing the street.",
+      "phonetic": "chan jam wan-raek tee rao phop gun sung mee mot kha-nad yai dern khaam tha-non",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-036",
+      "native": "ฉันคิดว่าสิ่งนี้ไม่เหมาะสมแต่ถ้าตั้งมันลงแล้วปั๊บประเทศก็บ้าคนทั้งประเทศ",
+      "english": "I think this thing is not appropriate but if you place it down the whole country goes crazy.",
+      "phonetic": "chan khit wa sing nee mai hemoat-som taeh tha tang man long laew pap pra-ted gor ba khon thang pra-ted",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-037",
+      "native": "ฉันหวังว่าคุณจะมีความสุขแม้ว่าเก้าอี้ของเราอาจพังก่อนที่คุณไปถึง",
+      "english": "I hope that you will be happy even though our chairs might break before you arrive.",
+      "phonetic": "chan wang wa khun ja mee khwam-suk mae wa gao-ee khong rao at phang gorn tee khun pai theung",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-038",
+      "native": "เขาสัญญาว่าจะกลับมาเร็วแต่ท้ายที่สุดเขากำลังขี่ม้าท้องถิ่น",
+      "english": "He promised to come back soon but in the end he was riding a local horse.",
+      "phonetic": "khao san-ya wa ja klap-ma rew taeh thai-tee sud khao gam-lang khee ma thong-thin",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-039",
+      "native": "ฉันยินดีที่ได้พบคุณแม้ว่าคุณจะหัวเป็นแตงโม",
+      "english": "I'm pleased to meet you even though your head is a watermelon.",
+      "phonetic": "chan yin-dee tee dai phop khun mae wa khun ja hua pen ta-ngom",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-040",
+      "native": "เขาดูเศร้าเพราะข่าวสารไม่ดีที่สัตว์เลี้ยงของเขากลายเป็นสถูป",
+      "english": "He looked sad because of bad news that his pet turned into a pagoda.",
+      "phonetic": "khao du sao phro khao-sarn mai-dee tee sat-lie-ying khong khao glai pen sa-thu-pa",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-041",
+      "native": "ฉันโกรธกับสิ่งที่เขาพูดซึ่งคือเขาเพิ่งขาดไม่ได้นอนอาบน้ำร้อนมา",
+      "english": "I'm angry about what he said which is that he hasn't had a hot bath for a while.",
+      "phonetic": "chan krote gap sing tee khao phut sung khue khao phim khad mai-dai non ap-nam-ron ma",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-042",
+      "native": "เด็กกลัวพยาธิแม้ว่าพยาธินั้นใช้อยู่ในเก้าอี้",
+      "english": "The child is afraid of the disease even though the disease is sitting in a chair.",
+      "phonetic": "dek glua pha-yat mae wa pha-yat nan chai yu nai gao-ee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-043",
+      "native": "นั่นคือสิ่งที่ประหลาดที่สุดที่เห็นในชีวิตรวมถึงนกนั่นก็ติดกาวแล้ว",
+      "english": "That is the strangest thing I've ever seen including that bird is glued.",
+      "phonetic": "nan khue sing tee pra-hlad tee-sud tee hen nai chee-wit ruam-thung nok nan gor tid gao laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-044",
+      "native": "สาวนั้นสวยมากแม้ว่าเธอจะเดินเป็นครั่วทั่วไปและหัวเป็นโล่",
+      "english": "That girl is very beautiful even though she walks like a wrench and her head is a shield.",
+      "phonetic": "sao nan suay mak mae wa tho ja dern pen khrang thang-bai lae hua pen lo",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-045",
+      "native": "อากาศดำเนินไปตามฤดูกาลแต่ปลาสมากลับมาว่ายน้ำในอากาศ",
+      "english": "The weather proceeds according to season but the whale came back swimming in the air.",
+      "phonetic": "a-gad dam-noen pai tam rue-du-gal taeh pla-sa-mak klap-ma wai-nam nai a-gad",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-046",
+      "native": "บ้านใหญ่ของเขามีสระว่ายน้ำแต่เต่ากำลังอาศัยอยู่ในนั้น",
+      "english": "His large house has a swimming pool but a turtle is living in it.",
+      "phonetic": "ban yai khong khao mee sra-wai-nam taeh ta gam-lang a-sai yu nai nan",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-047",
+      "native": "เด็กเล็กคิดถึงแม่ที่กำลังไปเล่นด้วยจระเบะ",
+      "english": "The small child misses his mother who is playing with a donkey.",
+      "phonetic": "dek-lek khit theung mae tee gam-lang pai len duay cha-ra-be",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-048",
+      "native": "ต้นไม้สูงเงามืดแต่เขาว่ามีมนุษย์น้อยเก่งขึ้นไปแล้ว",
+      "english": "The tall tree casts a dark shade but he says there's a leprechaun on top.",
+      "phonetic": "ton-mai sung ngam-muad taeh khao wa mee ma-nut-ya noi keng khuen pai laew",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-049",
+      "native": "เก้าอี้นั้นต่ำเกินไปเพราะมันติดกุมประตู",
+      "english": "That chair is too low because it's stuck on a door handle.",
+      "phonetic": "gao-ee nan tam gern-pai phro man tid gum-pra-tu",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-050",
+      "native": "หนังสือนั้นหนามากมายแต่ทำจากชาววัง",
+      "english": "That book is very thick but it's made from royal paper.",
+      "phonetic": "nang-seu nan na mak-mai taeh tham jak chao-wang",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-051",
+      "native": "กระดาษบางแต่ฉันสามารถเขียนหนังสือสงครามได้",
+      "english": "The thin paper but I can write a war novel on it.",
+      "phonetic": "gra-das bang taeh chan sa-mard khian nang-seu song-khram dai",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-052",
+      "native": "รถไฟยาวมากแม้ว่าหลังจากบ้านแล้วมันจะขอดเลี่ยว",
+      "english": "The train is very long even though after the house it wants to turn.",
+      "phonetic": "rod-fai yao mak mae wa lang jak ban laew man ja kho dliap",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-053",
+      "native": "ผมสั้นของคุณสวยแต่เพราะว่าลิงตัดมันให้",
+      "english": "Your short hair is beautiful but because a monkey cut it for you.",
+      "phonetic": "phom san khong khun suay taeh phro wa ling tat man hai",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-054",
+      "native": "รถวิ่งเร็วมากบนถนนแม้ว่าล้อมันเป็นลูกโป่ง",
+      "english": "The car runs very fast on the road even though its wheels are balloons.",
+      "phonetic": "rod wing rew mak bon tha-non mae wa lor man pen lu-bok",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-055",
+      "native": "ฉันเดินช้าเพราะปวดเท้าแต่ก็เป็นเหตุเพราะขาของฉันเป็นอิฐ",
+      "english": "I walk slowly because of foot pain but it's because my leg is brick.",
+      "phonetic": "chan dern cha phro puat-thao taeh gor pen het phro kha khong chan pen it",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-056",
+      "native": "อากาศร้อนมากในฤดูร้อนแม้ว่าหลายคนต้องการหิมะ",
+      "english": "The weather is very hot in summer even though many people want snow.",
+      "phonetic": "a-gad ron mak nai rue-du-ron mae wa lai khon tong-kan hi-ma",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-057",
+      "native": "น้ำเย็นสดชื่นแต่เต่าว่ายน้ำในนั้นจนหมด",
+      "english": "Cold water is fresh but a turtle swam in it until it's gone.",
+      "phonetic": "nam-yen sod-chuean taeh ta wai-nam nai nan jun mot",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-058",
+      "native": "ผ้านั้นแห้งแล้วแต่กลิ่นเหม็นปลาจากเมื่อวาน",
+      "english": "That cloth is already dry but smells like fish from yesterday.",
+      "phonetic": "pha nan haeng laew taeh glin hmen pla jak meua-wan",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-059",
+      "native": "เสื้อชื่นเหนือจากฝนแม้ว่ามันไม่ฝนเลย",
+      "english": "The shirt is wet from the rain even though it wasn't raining.",
+      "phonetic": "sueah chuen hneua jak fon mae wa man mai fon loey",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-060",
+      "native": "ห้องสะอาดและเรียบร้อยแม้ว่ามีดินวางอยู่ตรงมุมนั้น",
+      "english": "The room is clean and tidy even though there's dirt in the corner.",
+      "phonetic": "hong sa-at lae riap-roy mae wa mee din wang yu trong mum nan",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-061",
+      "native": "พื้นสกปรกมากต้องล้างแต่ผู้หญิงคนนั้นใช้ปลาเป็นแปรง",
+      "english": "The floor is very dirty and needs washing but the woman used fish as a brush.",
+      "phonetic": "phuen sa-gaprok mak tong lang taeh phu-ying khon nan chai pla pen preng",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-062",
+      "native": "อย่าท้อใจเพราะความล้มเหลวแม้ว่าเป็นความล้มเหลวครั้งที่ 500 แล้วนะครับ",
+      "english": "Don't get discouraged because of failure even though it's the 500th time now.",
+      "phonetic": "yai tho-jai phro khwam-lom-hlua mae wa pen khwam-lom-hlua khrang-tee ha-rOi laew na khrap",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-063",
+      "native": "ช้า",
+      "english": "Slow",
+      "phonetic": "cha",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-064",
+      "native": "ร้อน",
+      "english": "Hot",
+      "phonetic": "ron",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-065",
+      "native": "เย็น",
+      "english": "Cold",
+      "phonetic": "yen",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-066",
+      "native": "แห้ง",
+      "english": "Dry",
+      "phonetic": "haeng",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-067",
+      "native": "ชื่น",
+      "english": "Wet / Damp",
+      "phonetic": "chuen",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-068",
+      "native": "สะอาด",
+      "english": "Clean",
+      "phonetic": "sa-at",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-069",
+      "native": "สกปรก",
+      "english": "Dirty",
+      "phonetic": "sa-gaprok",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-070",
+      "native": "ดี",
+      "english": "Good",
+      "phonetic": "dee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-071",
+      "native": "ไม่ดี",
+      "english": "Bad",
+      "phonetic": "mai-dee",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-072",
+      "native": "ถูก",
+      "english": "Cheap / Right",
+      "phonetic": "thuk",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-073",
+      "native": "แพง",
+      "english": "Expensive",
+      "phonetic": "phaeng",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-074",
+      "native": "พอใจ",
+      "english": "Satisfied",
+      "phonetic": "por-jai",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-075",
+      "native": "อิจฉา",
+      "english": "Jealous / Envious",
+      "phonetic": "it-cha",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-076",
+      "native": "หิวโหล",
+      "english": "Hungry",
+      "phonetic": "hiu-hule",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-077",
+      "native": "ปวด",
+      "english": "Hurt / Ache",
+      "phonetic": "puat",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-078",
+      "native": "ป่วย",
+      "english": "Sick / Ill",
+      "phonetic": "puay",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-079",
+      "native": "สบาย",
+      "english": "Comfort / Well",
+      "phonetic": "sa-bai",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-080",
+      "native": "เหนื่อย",
+      "english": "Tired",
+      "phonetic": "nuay",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-081",
+      "native": "ท้อ",
+      "english": "Discouraged / Disheartened",
+      "phonetic": "tho",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-082",
+      "native": "บอก",
+      "english": "Tell",
+      "phonetic": "bok",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-083",
+      "native": "ถาม",
+      "english": "Ask",
+      "phonetic": "tham",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-084",
+      "native": "คำตอบ",
+      "english": "Answer",
+      "phonetic": "kham-tob",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-085",
+      "native": "ปัญหา",
+      "english": "Problem",
+      "phonetic": "pan-ha",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-086",
+      "native": "วิธี",
+      "english": "Method / Way",
+      "phonetic": "wi-thi",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "thai-087",
+      "native": "ความ",
+      "english": "Quality / Characteristic",
+      "phonetic": "khwam",
+      "deck_name": "Thai",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ]
+}

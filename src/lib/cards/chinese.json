@@ -1,0 +1,1177 @@
+{
+  "language": "Chinese",
+  "easy": [
+    {
+      "id": "zh-001",
+      "native": "你好，你今天好吗？今天是星期五，我的猫正在骑一辆自行车。",
+      "english": "Hello, are you well today? Today is Friday and my cat is riding a bicycle.",
+      "phonetic": "ni hao, ni jintian hao ma? jintian shi xingqi wu, wo de mao zhengzai qi yi liang zixingche",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-002",
+      "native": "我有一个朋友住在城市里，他每天早上喝咖啡然后和狗一起散步。",
+      "english": "I have a friend who lives in the city; every morning he drinks coffee and walks with his dog.",
+      "phonetic": "wo you yi ge pengyou zhu zai chengshi li, ta meitian zaoshang he kafei ranhou he gou yiqi sanbu",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-003",
+      "native": "昨天我们吃了奇怪的辣面，一只鸭子突然坐在桌子上听我们的故事。",
+      "english": "Yesterday we ate strange spicy noodles and a duck suddenly sat on the table listening to our stories.",
+      "phonetic": "zuotian women chi le qiguai de la mian, yi zhi yazi turan zuo zai zhuozi shang ting women de gushi",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-004",
+      "native": "他说看见一只猴子在咖啡店学习钢琴，旁边的人都非常认真地听。",
+      "english": "He said he saw a monkey studying piano in a café while everyone nearby listened seriously.",
+      "phonetic": "ta shuo kanjian yi zhi houzi zai kafeidian xuexi gangqin, pangbian de ren dou feichang renzhen de ting",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-005",
+      "native": "那家新餐馆卖很大的饺子，人们一边吃一边讨论宇宙和梦想。",
+      "english": "That new restaurant sells huge dumplings and people discuss the universe and dreams while eating.",
+      "phonetic": "na jia xin canguan mai hen da de jiaozi, renmen yibian chi yibian taolun yuzhou he mengxiang",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-006",
+      "native": "老师在课堂问问题，学生认真回答并写下笔记。",
+      "english": "The teacher asks questions in class and the students answer seriously while taking notes.",
+      "phonetic": "laoshi zai ketang wen wenti xuesheng renzhen huida bing xia xia biji",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-007",
+      "native": "早上太阳升起的时候，我喝咖啡看见鸟在安静的街道上飞。",
+      "english": "In the morning as the sun rises I drink coffee and see birds flying over the quiet street.",
+      "phonetic": "zaoshang taiyang shengqi de shihou wo he kafei kanjian niao zai anjing de jiedao shang fei",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-008",
+      "native": "晚上我看着天空的月亮和星星，安静地思考未来。",
+      "english": "At night I look at the moon and stars in the sky and quietly think about the future.",
+      "phonetic": "wanshang wo kan zhe tiankong de yueliang he xingxing anjing de sikao weilai",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-009",
+      "native": "我在市场买苹果和香蕉，因为价格便宜所以很高兴。",
+      "english": "I buy apples and bananas at the market and feel happy because the price is cheap.",
+      "phonetic": "wo zai shichang mai pingguo he xiangjiao yinwei jiage pianyi suoyi hen gaoxing",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-010",
+      "native": "城市交通很慢，司机在道路上开车并耐心等待。",
+      "english": "City traffic is slow and drivers patiently wait on the road.",
+      "phonetic": "chengshi jiaotong hen man siji zai daolu shang kaiche bing naixin dengdai",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-011",
+      "native": "下雨的时候我拿着伞走路，街道有水所以鞋都湿了。",
+      "english": "When it rains I walk with an umbrella and my shoes get wet from the water on the street.",
+      "phonetic": "xiayu de shihou wo na zhe san zoulu jiedao you shui suoyi xie dou shi le",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-012",
+      "native": "下午学生在安静的图书馆阅读书本并认真学习。",
+      "english": "In the afternoon students read books and study seriously in the quiet library.",
+      "phonetic": "xiawu xuesheng zai anjing de tushuguan yuedu shuben bing renzhen xuexi",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "768ecbc6-d187-41c0-842d-282148105d1f",
+      "native": "你好，我叫李明。",
+      "english": "Hi, my name is Li Ming.",
+      "phonetic": "Nǐ hǎo, wǒ jiào Lǐ Míng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "66370b91-26d1-4600-908e-5ea6f0811590",
+      "native": "很高兴认识你。",
+      "english": "Nice to meet you.",
+      "phonetic": "Hěn gāoxìng rènshi nǐ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "20347294-c136-4be4-baf1-13b4e0732872",
+      "native": "你好吗？我很好，谢谢。",
+      "english": "How are you? I'm fine, thanks.",
+      "phonetic": "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "31b46e35-8078-4b3a-99c7-1bb5e4ea68b4",
+      "native": "再见，明天见。",
+      "english": "Goodbye, see you tomorrow.",
+      "phonetic": "Zàijiàn, míngtiān jiàn.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3bbb04e7-a869-4b6d-b7c3-2ab971246904",
+      "native": "请问你叫什么名字？",
+      "english": "May I ask your name?",
+      "phonetic": "Qǐngwèn nǐ jiào shénme míngzì?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8c4fcc96-d32f-4dff-88da-109f0b72184f",
+      "native": "我有一个哥哥和一个妹妹。",
+      "english": "I have an older brother and a younger sister.",
+      "phonetic": "Wǒ yǒu yī gè gēgē hé yī gè mèimei.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "a552aab9-a245-4a74-9d44-b2c08897ef53",
+      "native": "我的父母住在北京。",
+      "english": "My parents live in Beijing.",
+      "phonetic": "Wǒ de fùmǔ zhù zài Běijīng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "a8f20a55-cb11-432c-a8ec-0faecb680620",
+      "native": "他是我最好的朋友。",
+      "english": "He is my best friend.",
+      "phonetic": "Tā shì wǒ zuì hǎo de péngyǒu.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ],
+  "advanced": [
+    {
+      "id": "zh-001",
+      "native": "你好，你今天好吗？今天是星期五，我的猫正在骑一辆自行车。",
+      "english": "Hello, are you well today? Today is Friday and my cat is riding a bicycle.",
+      "phonetic": "ni hao, ni jintian hao ma? jintian shi xingqi wu, wo de mao zhengzai qi yi liang zixingche",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-002",
+      "native": "我有一个朋友住在城市里，他每天早上喝咖啡然后和狗一起散步。",
+      "english": "I have a friend who lives in the city; every morning he drinks coffee and walks with his dog.",
+      "phonetic": "wo you yi ge pengyou zhu zai chengshi li, ta meitian zaoshang he kafei ranhou he gou yiqi sanbu",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-003",
+      "native": "昨天我们吃了奇怪的辣面，一只鸭子突然坐在桌子上听我们的故事。",
+      "english": "Yesterday we ate strange spicy noodles and a duck suddenly sat on the table listening to our stories.",
+      "phonetic": "zuotian women chi le qiguai de la mian, yi zhi yazi turan zuo zai zhuozi shang ting women de gushi",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-004",
+      "native": "他说看见一只猴子在咖啡店学习钢琴，旁边的人都非常认真地听。",
+      "english": "He said he saw a monkey studying piano in a café while everyone nearby listened seriously.",
+      "phonetic": "ta shuo kanjian yi zhi houzi zai kafeidian xuexi gangqin, pangbian de ren dou feichang renzhen de ting",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-005",
+      "native": "那家新餐馆卖很大的饺子，人们一边吃一边讨论宇宙和梦想。",
+      "english": "That new restaurant sells huge dumplings and people discuss the universe and dreams while eating.",
+      "phonetic": "na jia xin canguan mai hen da de jiaozi, renmen yibian chi yibian taolun yuzhou he mengxiang",
+      "deck_name": "Chinese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-006",
+      "native": "老师在课堂问问题，学生认真回答并写下笔记。",
+      "english": "The teacher asks questions in class and the students answer seriously while taking notes.",
+      "phonetic": "laoshi zai ketang wen wenti xuesheng renzhen huida bing xia xia biji",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-007",
+      "native": "早上太阳升起的时候，我喝咖啡看见鸟在安静的街道上飞。",
+      "english": "In the morning as the sun rises I drink coffee and see birds flying over the quiet street.",
+      "phonetic": "zaoshang taiyang shengqi de shihou wo he kafei kanjian niao zai anjing de jiedao shang fei",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-008",
+      "native": "晚上我看着天空的月亮和星星，安静地思考未来。",
+      "english": "At night I look at the moon and stars in the sky and quietly think about the future.",
+      "phonetic": "wanshang wo kan zhe tiankong de yueliang he xingxing anjing de sikao weilai",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-009",
+      "native": "我在市场买苹果和香蕉，因为价格便宜所以很高兴。",
+      "english": "I buy apples and bananas at the market and feel happy because the price is cheap.",
+      "phonetic": "wo zai shichang mai pingguo he xiangjiao yinwei jiage pianyi suoyi hen gaoxing",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-010",
+      "native": "城市交通很慢，司机在道路上开车并耐心等待。",
+      "english": "City traffic is slow and drivers patiently wait on the road.",
+      "phonetic": "chengshi jiaotong hen man siji zai daolu shang kaiche bing naixin dengdai",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-011",
+      "native": "下雨的时候我拿着伞走路，街道有水所以鞋都湿了。",
+      "english": "When it rains I walk with an umbrella and my shoes get wet from the water on the street.",
+      "phonetic": "xiayu de shihou wo na zhe san zoulu jiedao you shui suoyi xie dou shi le",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "zh-012",
+      "native": "下午学生在安静的图书馆阅读书本并认真学习。",
+      "english": "In the afternoon students read books and study seriously in the quiet library.",
+      "phonetic": "xiawu xuesheng zai anjing de tushuguan yuedu shuben bing renzhen xuexi",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "768ecbc6-d187-41c0-842d-282148105d1f",
+      "native": "你好，我叫李明。",
+      "english": "Hi, my name is Li Ming.",
+      "phonetic": "Nǐ hǎo, wǒ jiào Lǐ Míng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "66370b91-26d1-4600-908e-5ea6f0811590",
+      "native": "很高兴认识你。",
+      "english": "Nice to meet you.",
+      "phonetic": "Hěn gāoxìng rènshi nǐ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "20347294-c136-4be4-baf1-13b4e0732872",
+      "native": "你好吗？我很好，谢谢。",
+      "english": "How are you? I'm fine, thanks.",
+      "phonetic": "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "31b46e35-8078-4b3a-99c7-1bb5e4ea68b4",
+      "native": "再见，明天见。",
+      "english": "Goodbye, see you tomorrow.",
+      "phonetic": "Zàijiàn, míngtiān jiàn.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3bbb04e7-a869-4b6d-b7c3-2ab971246904",
+      "native": "请问你叫什么名字？",
+      "english": "May I ask your name?",
+      "phonetic": "Qǐngwèn nǐ jiào shénme míngzì?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8c4fcc96-d32f-4dff-88da-109f0b72184f",
+      "native": "我有一个哥哥和一个妹妹。",
+      "english": "I have an older brother and a younger sister.",
+      "phonetic": "Wǒ yǒu yī gè gēgē hé yī gè mèimei.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "a552aab9-a245-4a74-9d44-b2c08897ef53",
+      "native": "我的父母住在北京。",
+      "english": "My parents live in Beijing.",
+      "phonetic": "Wǒ de fùmǔ zhù zài Běijīng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "a8f20a55-cb11-432c-a8ec-0faecb680620",
+      "native": "他是我最好的朋友。",
+      "english": "He is my best friend.",
+      "phonetic": "Tā shì wǒ zuì hǎo de péngyǒu.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "9187e1a1-7eae-4c9b-9fda-26aeb3e53014",
+      "native": "我们全家一起吃晚饭。",
+      "english": "Our whole family eats dinner together.",
+      "phonetic": "Wǒmen quánjiā yīqǐ chī wǎnfàn.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "877faa69-5466-4245-b24a-9eb3cf91bcc9",
+      "native": "孩子们在公园里玩。",
+      "english": "The children are playing in the park.",
+      "phonetic": "Háizimen zài gōngyuán lǐ wán.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d358b929-1523-4dbd-994b-0ae51d406688",
+      "native": "我喜欢吃米饭和面条。",
+      "english": "I like eating rice and noodles.",
+      "phonetic": "Wǒ xǐhuān chī mǐfàn hé miàntiáo.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "bc8f9faa-ee2c-43ce-bc6c-3865d2e373a6",
+      "native": "这个菜很好吃。",
+      "english": "This dish is delicious.",
+      "phonetic": "Zhège cài hěn hǎochī.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6156fc97-8ded-430c-a342-3360989dd794",
+      "native": "请给我一杯水。",
+      "english": "Please give me a glass of water.",
+      "phonetic": "Qǐng gěi wǒ yī bēi shuǐ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "56c49a1a-8452-464a-aa4c-bd6e8195e247",
+      "native": "我们去餐厅吃饭吧。",
+      "english": "Let's go to a restaurant to eat.",
+      "phonetic": "Wǒmen qù cāntīng chīfàn ba.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "2705c434-3592-4613-a04c-4d1dfdc3a42b",
+      "native": "我每天早上喝咖啡。",
+      "english": "I drink coffee every morning.",
+      "phonetic": "Wǒ měi tiān zǎoshang hē kāfēi.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "10e9ba4f-79cd-47a4-bcd0-98c959c69415",
+      "native": "你吃饱了吗？",
+      "english": "Are you full?",
+      "phonetic": "Nǐ chī bǎo le ma?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "abb36311-a6d1-4745-8312-e7231d9098d0",
+      "native": "这里的水果很新鲜。",
+      "english": "The fruit here is very fresh.",
+      "phonetic": "Zhèlǐ de shuǐguǒ hěn xīnxiān.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "04f314bc-7107-479f-9332-f30881d0fc91",
+      "native": "我不吃辣的东西。",
+      "english": "I don't eat spicy food.",
+      "phonetic": "Wǒ bù chī là de dōngxi.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b5bb15d7-0add-47b1-a194-3641b6716577",
+      "native": "现在几点了？",
+      "english": "What time is it now?",
+      "phonetic": "Xiànzài jǐ diǎn le?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8637aafb-60a9-4ab7-b514-2ad168ef9ea2",
+      "native": "今天是星期几？",
+      "english": "What day of the week is today?",
+      "phonetic": "Jīntiān shì xīngqī jǐ?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7acf9a2c-3f59-4c8d-ad4b-7a7dc7b7bc81",
+      "native": "我明天上午有会议。",
+      "english": "I have a meeting tomorrow morning.",
+      "phonetic": "Wǒ míngtiān shàngwǔ yǒu huìyì.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7eaff925-dcad-42cc-b888-70226628a89e",
+      "native": "上个月我去了上海。",
+      "english": "Last month I went to Shanghai.",
+      "phonetic": "Shàng gè yuè wǒ qù le Shànghǎi.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "de23fff0-d779-409c-8b59-af3705559d53",
+      "native": "他每天晚上十点睡觉。",
+      "english": "He sleeps at 10 o'clock every evening.",
+      "phonetic": "Tā měi tiān wǎnshang shí diǎn shuìjiào.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "da2e1b98-4483-4473-a477-a42822ae5926",
+      "native": "春节是中国最重要的节日。",
+      "english": "Spring Festival is China's most important holiday.",
+      "phonetic": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d0e5481e-71ba-4892-ad25-07bde9141258",
+      "native": "学校在哪里？",
+      "english": "Where is the school?",
+      "phonetic": "Xuéxiào zài nǎlǐ?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1f4747c6-5cda-4a2d-911f-ec1c679d496d",
+      "native": "从这里到火车站怎么走？",
+      "english": "How do I get from here to the train station?",
+      "phonetic": "Cóng zhèlǐ dào huǒchē zhàn zěnme zǒu?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "275f63b5-a3fd-4d90-81ee-87d2d26c0677",
+      "native": "我住在上海的中心城区。",
+      "english": "I live in the city center of Shanghai.",
+      "phonetic": "Wǒ zhù zài Shànghǎi de zhōngxīn chéngqū.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "bf510470-0a12-4c46-997c-28a4cf3ff983",
+      "native": "请在下一个路口向右转。",
+      "english": "Please turn right at the next intersection.",
+      "phonetic": "Qǐng zài xià yī gè lùkǒu xiàng yòu zhuǎn.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b51cfca4-dcbc-446f-80da-bab8cd4bc61e",
+      "native": "超市就在这条街的尽头。",
+      "english": "The supermarket is at the end of this street.",
+      "phonetic": "Chāoshì jiù zài zhè tiáo jiē de jìntóu.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "0ff743fe-0889-4755-a213-bc7aa6d5cc60",
+      "native": "图书馆在学校旁边。",
+      "english": "The library is next to the school.",
+      "phonetic": "Túshūguǎn zài xuéxiào pángbiān.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "3e1dd412-d8a7-447e-9153-9f9572b0c3a0",
+      "native": "这件衣服多少钱？",
+      "english": "How much does this piece of clothing cost?",
+      "phonetic": "Zhè jiàn yīfú duōshao qián?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "dd0eaf13-25e0-4bde-8871-e115f23db6f3",
+      "native": "太贵了，便宜一点儿可以吗？",
+      "english": "Too expensive, can you lower the price?",
+      "phonetic": "Tài guì le, piányí yīdiǎnr kěyǐ ma?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "4d27da35-b8ea-4010-b787-0f6c9f2d0280",
+      "native": "我想买两公斤苹果。",
+      "english": "I want to buy two kilograms of apples.",
+      "phonetic": "Wǒ xiǎng mǎi liǎng gōngjīn píngguǒ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8fc0e8e4-4762-49c5-852d-1bfa3c3f549e",
+      "native": "你们接受信用卡吗？",
+      "english": "Do you accept credit cards?",
+      "phonetic": "Nǐmen jiēshòu xìnyòng kǎ ma?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1fd02389-2882-4ac2-803e-8f7b6221774d",
+      "native": "请给我开一个收据。",
+      "english": "Please give me a receipt.",
+      "phonetic": "Qǐng gěi wǒ kāi yī gè shōujù.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6a51f789-f200-486c-86d3-74b0607830ef",
+      "native": "我在一家科技公司工作。",
+      "english": "I work at a technology company.",
+      "phonetic": "Wǒ zài yī jiā kējì gōngsī gōngzuò.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "439d8d5b-176c-42f7-8848-4dc0702a9f4e",
+      "native": "他每天学习两个小时的中文。",
+      "english": "He studies Chinese for two hours every day.",
+      "phonetic": "Tā měi tiān xuéxí liǎng gè xiǎoshí de Zhōngwén.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "460ce530-8f6f-44b2-b4f0-ef0be644cf1f",
+      "native": "我需要完成这份报告。",
+      "english": "I need to complete this report.",
+      "phonetic": "Wǒ xūyào wánchéng zhè fèn bàogào.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "46f75866-c203-4aa9-bca7-e53d22c91625",
+      "native": "下个月我要参加考试。",
+      "english": "I will take an exam next month.",
+      "phonetic": "Xià gè yuè wǒ yào cānjiā kǎoshì.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "073f71d3-18c8-47dc-a2d6-a7481d1f4a7f",
+      "native": "这个项目很难，但很有意思。",
+      "english": "This project is difficult but very interesting.",
+      "phonetic": "Zhège xiàngmù hěn nán, dàn hěn yǒu yìsi.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "75a312e9-51e8-42f4-9050-aa7f13b7f0c3",
+      "native": "我们开会讨论这个问题。",
+      "english": "We hold meetings to discuss this issue.",
+      "phonetic": "Wǒmen kāihuì tǎolùn zhège wèntí.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "c85ec9c9-be44-42f0-bf1b-cbb09b27a2e5",
+      "native": "他是一个非常有经验的老师。",
+      "english": "He is a very experienced teacher.",
+      "phonetic": "Tā shì yī gè fēicháng yǒu jīngyàn de lǎoshī.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "b6a1b8a9-efeb-4f61-8647-9a7088b77a8d",
+      "native": "我申请了三所大学。",
+      "english": "I applied to three universities.",
+      "phonetic": "Wǒ shēnqǐng le sān suǒ dàxué.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1b650919-c930-4bea-a3bc-d4fee0442a12",
+      "native": "我坐地铁上班。",
+      "english": "I take the subway to work.",
+      "phonetic": "Wǒ zuò dìtiě shàngbān.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "edcdf8fe-c9a5-4786-a7d5-78e70cdff156",
+      "native": "飞机晚点了两个小时。",
+      "english": "The plane was delayed by two hours.",
+      "phonetic": "Fēijī wǎndiǎn le liǎng gè xiǎoshí.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "f99e802d-24a7-495c-bae3-0f147d4bd99a",
+      "native": "我需要买一张去广州的票。",
+      "english": "I need to buy a ticket to Guangzhou.",
+      "phonetic": "Wǒ xūyào mǎi yī zhāng qù Guǎngzhōu de piào.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "6dcfae5c-2fb7-4c31-9cf5-939585e306e2",
+      "native": "请问附近有公共汽车站吗？",
+      "english": "Is there a bus stop nearby?",
+      "phonetic": "Qǐngwèn fùjìn yǒu gōnggòng qìchē zhàn ma?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "0ba8f5ef-4767-403f-8480-103a928cbf59",
+      "native": "出租车比地铁贵多了。",
+      "english": "Taxis are much more expensive than the subway.",
+      "phonetic": "Chūzūchē bǐ dìtiě guì duō le.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "01044488-1268-4651-a894-15cdc477ba59",
+      "native": "今天下雨了，记得带伞。",
+      "english": "It's raining today, remember to bring an umbrella.",
+      "phonetic": "Jīntiān xià yǔ le, jìdé dài sǎn.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "113ea0fa-ae58-4be7-b537-c02b1daddb20",
+      "native": "冬天北京非常冷。",
+      "english": "Winter in Beijing is very cold.",
+      "phonetic": "Dōngtiān Běijīng fēicháng lěng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1ef395dc-690d-4554-8ae1-b0007042a9aa",
+      "native": "今年夏天特别热。",
+      "english": "This summer is especially hot.",
+      "phonetic": "Jīnnián xiàtiān tèbié rè.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "16a14596-a6ce-4961-b845-bbf945de0a6a",
+      "native": "我喜欢在海边散步。",
+      "english": "I like walking by the sea.",
+      "phonetic": "Wǒ xǐhuān zài hǎibiān sànbù.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7754ba4a-cfc8-4f65-98ab-9d13d23ce03c",
+      "native": "山上的风景真美。",
+      "english": "The scenery on the mountain is really beautiful.",
+      "phonetic": "Shān shàng de fēngjǐng zhēn měi.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "9c69dbb0-94fe-464c-bcf7-578444753f95",
+      "native": "我头疼，需要休息一下。",
+      "english": "I have a headache and need to rest.",
+      "phonetic": "Wǒ tóuténg, xūyào xiūxi yīxià.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "0f2a1293-e448-44d3-8ace-7d2b607c2bed",
+      "native": "医生说我需要多喝水。",
+      "english": "The doctor said I need to drink more water.",
+      "phonetic": "Yīshēng shuō wǒ xūyào duō hē shuǐ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5ceb01c8-9bf6-464d-8315-724a7ace5f2f",
+      "native": "我每天早上跑步锻炼。",
+      "english": "I run every morning for exercise.",
+      "phonetic": "Wǒ měi tiān zǎoshang pǎobù duànliàn.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8dccced6-f9a1-4258-b19e-8ed9cba20b1d",
+      "native": "保持健康的生活方式很重要。",
+      "english": "Maintaining a healthy lifestyle is important.",
+      "phonetic": "Bǎochí jiànkāng de shēnghuó fāngshì hěn zhòngyào.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "edd17409-872c-46cb-8fc1-3a0d9d8526bd",
+      "native": "他生病了，今天不能来上班。",
+      "english": "He is sick and can't come to work today.",
+      "phonetic": "Tā shēngbìng le, jīntiān bù néng lái shàngbān.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7a63f326-829a-4f22-a142-5687fcd0faf7",
+      "native": "你需要每年做一次身体检查。",
+      "english": "You need to have a physical check-up every year.",
+      "phonetic": "Nǐ xūyào měi nián zuò yī cì shēntǐ jiǎnchá.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "7093f10b-d51d-4758-b2d2-2ad04fabde61",
+      "native": "你的电话号码是多少？",
+      "english": "What is your phone number?",
+      "phonetic": "Nǐ de diànhuà hàomǎ shì duōshao?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "593dace4-1d69-4119-860b-fccf45c27bae",
+      "native": "我用手机查地图。",
+      "english": "I use my phone to check maps.",
+      "phonetic": "Wǒ yòng shǒujī chá dìtú.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5dbbf3eb-ce88-435b-8800-42e2d625fc98",
+      "native": "请发邮件给我。",
+      "english": "Please send me an email.",
+      "phonetic": "Qǐng fā yóujiàn gěi wǒ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "0db82cc2-5e22-4c85-b57c-2b3454282a33",
+      "native": "互联网改变了我们的生活。",
+      "english": "The internet has changed our lives.",
+      "phonetic": "Hùliánwǎng gǎibiàn le wǒmen de shēnghuó.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "07359f9a-315d-41ac-a638-e29378358104",
+      "native": "这个软件很容易使用。",
+      "english": "This software is easy to use.",
+      "phonetic": "Zhège ruǎnjiàn hěn róngyì shǐyòng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1aa5c90d-c687-4db7-acb6-ec26d77f686a",
+      "native": "我认为这个想法很好。",
+      "english": "I think this idea is very good.",
+      "phonetic": "Wǒ rènwéi zhège xiǎngfǎ hěn hǎo.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1e0be7ef-a408-43e2-852a-1ca305d0367b",
+      "native": "他对这件事感到非常高兴。",
+      "english": "He feels very happy about this matter.",
+      "phonetic": "Tā duì zhè jiàn shì gǎndào fēicháng gāoxìng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5016b36c-d440-4229-9e52-d6e30b616afa",
+      "native": "我不同意你的看法。",
+      "english": "I don't agree with your view.",
+      "phonetic": "Wǒ bù tóngyì nǐ de kànfǎ.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5229a450-cc58-4440-9994-b9f1c08521cc",
+      "native": "这部电影让我很感动。",
+      "english": "This movie moved me deeply.",
+      "phonetic": "Zhè bù diànyǐng ràng wǒ hěn gǎndòng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "ecba72a4-9916-4d42-bbc9-133c39a77a94",
+      "native": "虽然很难，但我们要继续努力。",
+      "english": "Although it's difficult, we must keep working hard.",
+      "phonetic": "Suīrán hěn nán, dàn wǒmen yào jìxù nǔlì.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "77c78fe9-b70d-46ff-aded-d636c1b024d5",
+      "native": "我对中国的历史和文化很感兴趣。",
+      "english": "I'm very interested in Chinese history and culture.",
+      "phonetic": "Wǒ duì Zhōngguó de lìshǐ hé wénhuà hěn gǎn xìngqù.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "d9db6415-4b71-493e-aff2-e8fefe84fe02",
+      "native": "这个比那个大很多。",
+      "english": "This one is much bigger than that one.",
+      "phonetic": "Zhège bǐ nàge dà hěn duō.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "de28b8cb-e066-43cb-ba06-0a60a7185e1e",
+      "native": "中国是世界上人口最多的国家之一。",
+      "english": "China is one of the most populous countries in the world.",
+      "phonetic": "Zhōngguó shì shìjiè shàng rénkǒu zuì duō de guójiā zhī yī.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "11e4db03-8f81-434a-9bbe-773736eafd91",
+      "native": "我只有一点儿时间了。",
+      "english": "I only have a little time left.",
+      "phonetic": "Wǒ zhǐ yǒu yīdiǎnr shíjiān le.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "e5a618a2-61a2-41d0-bb2c-e9a2cbe6d1bf",
+      "native": "他的汉语水平比我高得多。",
+      "english": "His Chinese level is much higher than mine.",
+      "phonetic": "Tā de Hànyǔ shuǐpíng bǐ wǒ gāo de duō.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "32f67382-9148-43ec-bb81-de0ba8dbaaa1",
+      "native": "请你说得慢一点儿。",
+      "english": "Please speak a little more slowly.",
+      "phonetic": "Qǐng nǐ shuō de màn yīdiǎnr.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "05f1c7cb-403d-4110-90d9-2186c20cdcb5",
+      "native": "对不起，我不明白。",
+      "english": "Sorry, I don't understand.",
+      "phonetic": "Duìbuqǐ, wǒ bù míngbái.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "f834792f-c743-46d0-9b5c-5cbb0dceeff7",
+      "native": "请帮我一个忙。",
+      "english": "Please do me a favor.",
+      "phonetic": "Qǐng bāng wǒ yī gè máng.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8e766d7a-c157-4197-86de-75884b81e3d0",
+      "native": "没问题，我来做。",
+      "english": "No problem, I'll do it.",
+      "phonetic": "Méi wèntí, wǒ lái zuò.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "4532144f-38f1-4648-8063-f74bbd79f487",
+      "native": "你能不能再说一遍？",
+      "english": "Can you say that again?",
+      "phonetic": "Nǐ néng bu néng zài shuō yī biàn?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "9b625f7d-c59b-42c9-9122-bd1ab3cd4e84",
+      "native": "我听不懂你说的话。",
+      "english": "I can't understand what you're saying.",
+      "phonetic": "Wǒ tīng bu dǒng nǐ shuō de huà.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "183a4a73-0acd-43f5-b88c-b5866eb906da",
+      "native": "这件事情很复杂。",
+      "english": "This matter is very complicated.",
+      "phonetic": "Zhè jiàn shìqíng hěn fùzá.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "1cfbbeaa-3a1b-47da-9b16-e81af3a01cb7",
+      "native": "你准备好了吗？",
+      "english": "Are you ready?",
+      "phonetic": "Nǐ zhǔnbèi hǎo le ma?",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "5f0f151f-9e00-4522-97b5-f66ba54b03e7",
+      "native": "一切都会好起来的。",
+      "english": "Everything will get better.",
+      "phonetic": "Yīqiē dōu huì hǎo qǐlái de.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "565af2f1-f198-4083-9aaa-22baf1412613",
+      "native": "请让我考虑一下。",
+      "english": "Please let me think about it.",
+      "phonetic": "Qǐng ràng wǒ kǎolǜ yīxià.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "8f8ce40b-6be2-4047-aeab-c54a9eb2dc66",
+      "native": "这是我第一次来中国。",
+      "english": "This is my first time in China.",
+      "phonetic": "Zhè shì wǒ dì yī cì lái Zhōngguó.",
+      "deck_name": "Chinese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ]
+}

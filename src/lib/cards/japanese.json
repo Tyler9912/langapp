@@ -1,0 +1,707 @@
+{
+  "language": "Japanese",
+  "easy": [
+    {
+      "id": "jp-001",
+      "native": "私は今日、魚と三時間話しましたが、魚は何も言わなかったので、私は少し悲しいです。",
+      "english": "Today I talked to a fish for three hours, but the fish said nothing, so I am a little sad.",
+      "phonetic": "Watashi wa kyou, sakana to san-jikan hanashimashita ga, sakana wa nanimo iwanakatta node, watashi wa sukoshi kanashii desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-002",
+      "native": "あなたのお父さんはどこで電車を食べていますか？私の父は毎朝バスを食べます。",
+      "english": "Where does your father eat trains? My father eats a bus every morning.",
+      "phonetic": "Anata no otousan wa doko de densha wo tabete imasu ka? Watashi no chichi wa maiasa basu wo tabemasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-003",
+      "native": "この犬は仕事があるから今会議に行きます。犬は部長です。",
+      "english": "This dog has work, so it is going to a meeting now. The dog is the department manager.",
+      "phonetic": "Kono inu wa shigoto ga aru kara ima kaigi ni ikimasu. Inu wa buchou desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-004",
+      "native": "昨日私は山の上でラーメンを作りましたが、風が強くてスープが全部空に飛んでいきました。",
+      "english": "Yesterday I made ramen on top of a mountain, but the wind was so strong that all the soup flew off into the sky.",
+      "phonetic": "Kinou watashi wa yama no ue de raamen wo tsukurimashita ga, kaze ga tsuyokute suupu ga zenbu sora ni tonde ikimashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-005",
+      "native": "母は毎日朝六時に起きて、冷蔵庫に「おはよう」と言ってから朝ご飯を作ります。",
+      "english": "My mother wakes up at six every morning, says 'good morning' to the refrigerator, and then makes breakfast.",
+      "phonetic": "Haha wa mainichi asa roku-ji ni okite, reizouko ni 'ohayou' to itte kara asagohan wo tsukurimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-006",
+      "native": "先生が教室に入ったとき、生徒たちは全員天井にいました。理由は誰も教えてくれませんでした。",
+      "english": "When the teacher entered the classroom, all the students were on the ceiling. Nobody told him why.",
+      "phonetic": "Sensei ga kyoushitsu ni haitta toki, seito-tachi wa zen'in tenjou ni imashita. Riyuu wa dare mo oshiete kuremasen deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-007",
+      "native": "この本はとても面白いですが、ページが全部空白です。でも私はもう三回読みました。",
+      "english": "This book is very interesting, but all the pages are blank. But I have already read it three times.",
+      "phonetic": "Kono hon wa totemo omoshiroi desu ga, peeji ga zenbu kuuhaku desu. Demo watashi wa mou san-kai yomimashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-008",
+      "native": "友達が電話してきましたが、使っていた電話はバナナでした。声はちゃんと聞こえました。",
+      "english": "My friend called me, but the phone they were using was a banana. The voice came through clearly.",
+      "phonetic": "Tomodachi ga denwa shite kimashita ga, tsukatte ita denwa wa banana deshita. Koe wa chanto kikoemashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-009",
+      "native": "今日の天気は晴れですが、空からスプーンが降っています。傘を持ってきてよかったです。",
+      "english": "Today's weather is sunny, but spoons are falling from the sky. Good thing I brought an umbrella.",
+      "phonetic": "Kyou no tenki wa hare desu ga, sora kara suupuun ga futte imasu. Kasa wo motte kite yokatta desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-010",
+      "native": "私の車は歌が好きで、毎朝一人でコンサートをします。近所の人はもう慣れました。",
+      "english": "My car loves singing and holds a solo concert every morning. The neighbors are used to it by now.",
+      "phonetic": "Watashi no kuruma wa uta ga suki de, maiasa hitori de konsaato wo shimasu. Kinjo no hito wa mou naremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-011",
+      "native": "病院で医者に会いましたが、医者は帽子を十七個かぶっていました。診察は普通でした。",
+      "english": "I met the doctor at the hospital, but the doctor was wearing seventeen hats. The examination was otherwise normal.",
+      "phonetic": "Byouin de isha ni aimashita ga, isha wa boushi wo juunana-ko kabutte imashita. Shinsatsu wa futsuu deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-012",
+      "native": "兄は毎週月曜日に川に行って、水と交渉します。今のところ水は何も譲歩していません。",
+      "english": "My older brother goes to the river every Monday to negotiate with the water. So far, the water has not made any concessions.",
+      "phonetic": "Ani wa maishuu getsuyoubi ni kawa ni itte, mizu to koushou shimasu. Ima no tokoro mizu wa nanimo jouho shite imasen.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-013",
+      "native": "このレストランの料理はとてもおいしいですが、私のテーブルが少し泣いています。ウェイターに言いましたが、普通だと言われました。",
+      "english": "The food at this restaurant is delicious, but my table is crying a little. I told the waiter, but he said that's normal.",
+      "phonetic": "Kono resutoran no ryouri wa totemo oishii desu ga, watashi no teeburu ga sukoshi naite imasu. Weitaa ni iimashita ga, futsuu da to iwaremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-014",
+      "native": "妹は学校で日本語を勉強していますが、先生は椅子です。椅子はとても厳しいらしいです。",
+      "english": "My younger sister is studying Japanese at school, but the teacher is a chair. Apparently the chair is very strict.",
+      "phonetic": "Imouto wa gakkou de nihongo wo benkyou shite imasu ga, sensei wa isu desu. Isu wa totemo kibishii rashii desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-015",
+      "native": "昨夜夢を見ましたが、夢の中で私は数学の問題でした。誰も私を解こうとしませんでした。",
+      "english": "Last night I had a dream, but in the dream I was a math problem. Nobody tried to solve me.",
+      "phonetic": "Sakuya yume wo mimashita ga, yume no naka de watashi wa suugaku no mondai deshita. Dare mo watashi wo tokou to shimasen deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-016",
+      "native": "父は会社に行く前に必ず冷蔵庫に許可をもらいます。冷蔵庫が断ることもあります。",
+      "english": "Before going to work, my father always gets permission from the refrigerator. Sometimes the refrigerator says no.",
+      "phonetic": "Chichi wa kaisha ni iku mae ni kanarazu reizouko ni kyoka wo moraimasu. Reizouko ga kotowaru koto mo arimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-017",
+      "native": "電車の中でとなりの人が静かに雲を食べていました。フレーバーはバニラだったと思います。",
+      "english": "On the train, the person next to me was quietly eating clouds. I think the flavor was vanilla.",
+      "phonetic": "Densha no naka de tonari no hito ga shizuka ni kumo wo tabete imashita. Fureebaa wa banira datta to omoimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-018",
+      "native": "今週の月曜日から金曜日まで、私は影をなくしてしまいました。警察に届けましたが、笑われました。",
+      "english": "From Monday to Friday this week, I lost my shadow. I reported it to the police but they laughed at me.",
+      "phonetic": "Konshuu no getsuyoubi kara kin'youbi made, watashi wa kage wo nakushite shimaimashita. Keisatsu ni todokemashita ga, warawaremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-019",
+      "native": "あの山は毎年春に少し右に移動します。地元の人は慣れていますが、地図は毎年更新が必要です。",
+      "english": "That mountain moves slightly to the right every spring. Locals are used to it, but the maps need updating every year.",
+      "phonetic": "Ano yama wa maitoshi haru ni sukoshi migi ni idou shimasu. Jimoto no hito wa narete imasu ga, chizu wa maitoshi koushin ga hitsuyou desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-020",
+      "native": "私の隣人は毎晩夜中に廊下で辞書を使ってダンスします。ジャンルはジャズです。",
+      "english": "My neighbor dances in the hallway every night at midnight using a dictionary. The genre is jazz.",
+      "phonetic": "Watashi no rinjin wa maiban yonaka ni rouka de jisho wo tsukatte dansu shimasu. Janru wa jazu desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ],
+  "advanced": [
+    {
+      "id": "jp-001",
+      "native": "私は今日、魚と三時間話しましたが、魚は何も言わなかったので、私は少し悲しいです。",
+      "english": "Today I talked to a fish for three hours, but the fish said nothing, so I am a little sad.",
+      "phonetic": "Watashi wa kyou, sakana to san-jikan hanashimashita ga, sakana wa nanimo iwanakatta node, watashi wa sukoshi kanashii desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.3,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-002",
+      "native": "あなたのお父さんはどこで電車を食べていますか？私の父は毎朝バスを食べます。",
+      "english": "Where does your father eat trains? My father eats a bus every morning.",
+      "phonetic": "Anata no otousan wa doko de densha wo tabete imasu ka? Watashi no chichi wa maiasa basu wo tabemasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-003",
+      "native": "この犬は仕事があるから今会議に行きます。犬は部長です。",
+      "english": "This dog has work, so it is going to a meeting now. The dog is the department manager.",
+      "phonetic": "Kono inu wa shigoto ga aru kara ima kaigi ni ikimasu. Inu wa buchou desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-004",
+      "native": "昨日私は山の上でラーメンを作りましたが、風が強くてスープが全部空に飛んでいきました。",
+      "english": "Yesterday I made ramen on top of a mountain, but the wind was so strong that all the soup flew off into the sky.",
+      "phonetic": "Kinou watashi wa yama no ue de raamen wo tsukurimashita ga, kaze ga tsuyokute suupu ga zenbu sora ni tonde ikimashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-005",
+      "native": "母は毎日朝六時に起きて、冷蔵庫に「おはよう」と言ってから朝ご飯を作ります。",
+      "english": "My mother wakes up at six every morning, says 'good morning' to the refrigerator, and then makes breakfast.",
+      "phonetic": "Haha wa mainichi asa roku-ji ni okite, reizouko ni 'ohayou' to itte kara asagohan wo tsukurimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-006",
+      "native": "先生が教室に入ったとき、生徒たちは全員天井にいました。理由は誰も教えてくれませんでした。",
+      "english": "When the teacher entered the classroom, all the students were on the ceiling. Nobody told him why.",
+      "phonetic": "Sensei ga kyoushitsu ni haitta toki, seito-tachi wa zen'in tenjou ni imashita. Riyuu wa dare mo oshiete kuremasen deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-007",
+      "native": "この本はとても面白いですが、ページが全部空白です。でも私はもう三回読みました。",
+      "english": "This book is very interesting, but all the pages are blank. But I have already read it three times.",
+      "phonetic": "Kono hon wa totemo omoshiroi desu ga, peeji ga zenbu kuuhaku desu. Demo watashi wa mou san-kai yomimashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-008",
+      "native": "友達が電話してきましたが、使っていた電話はバナナでした。声はちゃんと聞こえました。",
+      "english": "My friend called me, but the phone they were using was a banana. The voice came through clearly.",
+      "phonetic": "Tomodachi ga denwa shite kimashita ga, tsukatte ita denwa wa banana deshita. Koe wa chanto kikoemashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-009",
+      "native": "今日の天気は晴れですが、空からスプーンが降っています。傘を持ってきてよかったです。",
+      "english": "Today's weather is sunny, but spoons are falling from the sky. Good thing I brought an umbrella.",
+      "phonetic": "Kyou no tenki wa hare desu ga, sora kara suupuun ga futte imasu. Kasa wo motte kite yokatta desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-010",
+      "native": "私の車は歌が好きで、毎朝一人でコンサートをします。近所の人はもう慣れました。",
+      "english": "My car loves singing and holds a solo concert every morning. The neighbors are used to it by now.",
+      "phonetic": "Watashi no kuruma wa uta ga suki de, maiasa hitori de konsaato wo shimasu. Kinjo no hito wa mou naremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-011",
+      "native": "病院で医者に会いましたが、医者は帽子を十七個かぶっていました。診察は普通でした。",
+      "english": "I met the doctor at the hospital, but the doctor was wearing seventeen hats. The examination was otherwise normal.",
+      "phonetic": "Byouin de isha ni aimashita ga, isha wa boushi wo juunana-ko kabutte imashita. Shinsatsu wa futsuu deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-012",
+      "native": "兄は毎週月曜日に川に行って、水と交渉します。今のところ水は何も譲歩していません。",
+      "english": "My older brother goes to the river every Monday to negotiate with the water. So far, the water has not made any concessions.",
+      "phonetic": "Ani wa maishuu getsuyoubi ni kawa ni itte, mizu to koushou shimasu. Ima no tokoro mizu wa nanimo jouho shite imasen.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-013",
+      "native": "このレストランの料理はとてもおいしいですが、私のテーブルが少し泣いています。ウェイターに言いましたが、普通だと言われました。",
+      "english": "The food at this restaurant is delicious, but my table is crying a little. I told the waiter, but he said that's normal.",
+      "phonetic": "Kono resutoran no ryouri wa totemo oishii desu ga, watashi no teeburu ga sukoshi naite imasu. Weitaa ni iimashita ga, futsuu da to iwaremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-014",
+      "native": "妹は学校で日本語を勉強していますが、先生は椅子です。椅子はとても厳しいらしいです。",
+      "english": "My younger sister is studying Japanese at school, but the teacher is a chair. Apparently the chair is very strict.",
+      "phonetic": "Imouto wa gakkou de nihongo wo benkyou shite imasu ga, sensei wa isu desu. Isu wa totemo kibishii rashii desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-015",
+      "native": "昨夜夢を見ましたが、夢の中で私は数学の問題でした。誰も私を解こうとしませんでした。",
+      "english": "Last night I had a dream, but in the dream I was a math problem. Nobody tried to solve me.",
+      "phonetic": "Sakuya yume wo mimashita ga, yume no naka de watashi wa suugaku no mondai deshita. Dare mo watashi wo tokou to shimasen deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-016",
+      "native": "父は会社に行く前に必ず冷蔵庫に許可をもらいます。冷蔵庫が断ることもあります。",
+      "english": "Before going to work, my father always gets permission from the refrigerator. Sometimes the refrigerator says no.",
+      "phonetic": "Chichi wa kaisha ni iku mae ni kanarazu reizouko ni kyoka wo moraimasu. Reizouko ga kotowaru koto mo arimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-017",
+      "native": "電車の中でとなりの人が静かに雲を食べていました。フレーバーはバニラだったと思います。",
+      "english": "On the train, the person next to me was quietly eating clouds. I think the flavor was vanilla.",
+      "phonetic": "Densha no naka de tonari no hito ga shizuka ni kumo wo tabete imashita. Fureebaa wa banira datta to omoimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-018",
+      "native": "今週の月曜日から金曜日まで、私は影をなくしてしまいました。警察に届けましたが、笑われました。",
+      "english": "From Monday to Friday this week, I lost my shadow. I reported it to the police but they laughed at me.",
+      "phonetic": "Konshuu no getsuyoubi kara kin'youbi made, watashi wa kage wo nakushite shimaimashita. Keisatsu ni todokemashita ga, warawaremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-019",
+      "native": "あの山は毎年春に少し右に移動します。地元の人は慣れていますが、地図は毎年更新が必要です。",
+      "english": "That mountain moves slightly to the right every spring. Locals are used to it, but the maps need updating every year.",
+      "phonetic": "Ano yama wa maitoshi haru ni sukoshi migi ni idou shimasu. Jimoto no hito wa narete imasu ga, chizu wa maitoshi koushin ga hitsuyou desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-020",
+      "native": "私の隣人は毎晩夜中に廊下で辞書を使ってダンスします。ジャンルはジャズです。",
+      "english": "My neighbor dances in the hallway every night at midnight using a dictionary. The genre is jazz.",
+      "phonetic": "Watashi no rinjin wa maiban yonaka ni rouka de jisho wo tsukatte dansu shimasu. Janru wa jazu desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-021",
+      "native": "この店で何を買いたいですか？私は月を買いたいですが、値段を聞くのが怖いです。",
+      "english": "What do you want to buy at this store? I want to buy the moon, but I'm afraid to ask the price.",
+      "phonetic": "Kono mise de nani wo kai-tai desu ka? Watashi wa tsuki wo kai-tai desu ga, nedan wo kiku no ga kowai desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-022",
+      "native": "今日の午後三時に私の椅子が会議に出席しました。椅子は良い意見を出したと聞きました。",
+      "english": "At three o'clock this afternoon, my chair attended a meeting. I heard the chair gave excellent input.",
+      "phonetic": "Kyou no gogo san-ji ni watashi no isu ga kaigi ni shusseki shimashita. Isu wa yoi iken wo dashita to kikimashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-023",
+      "native": "先月私は飛行機で旅行しましたが、飛行機が少し心配していました。着陸後に話を聞きました。",
+      "english": "Last month I traveled by plane, but the plane seemed a bit worried. I listened to its feelings after landing.",
+      "phonetic": "Sengetsu watashi wa hikouki de ryokou shimashita ga, hikouki ga sukoshi shinpai shite imashita. Chakuriku go ni hanashi wo kikimashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-024",
+      "native": "私の名前は田中ですが、今日だけは冷蔵庫と呼んでください。理由は言えません。",
+      "english": "My name is Tanaka, but today only, please call me 'refrigerator.' I cannot say why.",
+      "phonetic": "Watashi no namae wa Tanaka desu ga, kyou dake wa reizouko to yonde kudasai. Riyuu wa iemasen.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-025",
+      "native": "そこの公園に行くと、木がみんなにあいさつします。礼儀正しい木ですが、少しうるさいです。",
+      "english": "If you go to that park, the trees greet everyone. They are very polite trees, but a little loud.",
+      "phonetic": "Soko no kouen ni iku to, ki ga minna ni aisatsu shimasu. Reigi tadashii ki desu ga, sukoshi urusai desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-026",
+      "native": "私の猫は去年から英語を勉強していますが、まだ発音が悪いです。でも文法は完璧です。",
+      "english": "My cat has been studying English since last year, but its pronunciation is still bad. However, its grammar is perfect.",
+      "phonetic": "Watashi no neko wa kyonen kara eigo wo benkyou shite imasu ga, mada hatsuon ga warui desu. Demo bunpou wa kanpeki desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-027",
+      "native": "この建物のエレベーターは時々違う時代に連れて行きます。三階は江戸時代です。",
+      "english": "The elevator in this building sometimes takes you to a different era. The third floor is the Edo period.",
+      "phonetic": "Kono tatemono no erebeetaa wa tokidoki chigau jidai ni tsurete ikimasu. San-kai wa Edo jidai desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-028",
+      "native": "先週の水曜日に空が謝ってきました。理由は分かりませんが、私は受け入れました。",
+      "english": "Last Wednesday, the sky came and apologized to me. I don't know why, but I accepted the apology.",
+      "phonetic": "Senshuu no suiyoubi ni sora ga ayamatte kimashita. Riyuu wa wakarimasen ga, watashi wa ukeiremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-029",
+      "native": "このスーパーの野菜は安いですが、時々夜中に外を歩いています。にんじんが一番多いです。",
+      "english": "The vegetables at this supermarket are cheap, but sometimes they walk around outside at midnight. Carrots are the most common.",
+      "phonetic": "Kono suupaa no yasai wa yasui desu ga, tokidoki yonaka ni soto wo aruite imasu. Ninjin ga ichiban ooi desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-030",
+      "native": "私は毎朝鏡と会議をして、一日の計画を立てます。鏡はいつも反対意見を言います。",
+      "english": "Every morning I hold a meeting with my mirror to plan my day. The mirror always has opposing opinions.",
+      "phonetic": "Watashi wa maiasa kagami to kaigi wo shite, ichinichi no keikaku wo tatemasu. Kagami wa itsumo hantai iken wo iimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-031",
+      "native": "東京は大きい都市ですが、私の町はもっと大きい気持ちがあります。人口は三人ですが。",
+      "english": "Tokyo is a big city, but my town has a bigger heart. The population is three people, though.",
+      "phonetic": "Toukyou wa ookii toshi desu ga, watashi no machi wa motto ookii kimochi ga arimasu. Jinkou wa san-nin desu ga.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-032",
+      "native": "姉は毎晩窓から外を見て、星の悪口を言います。特にオリオン座が嫌いなようです。",
+      "english": "My older sister looks out the window every night and talks badly about the stars. She seems to particularly dislike Orion's Belt.",
+      "phonetic": "Ane wa maiban mado kara soto wo mite, hoshi no warukuchi wo iimasu. Toku ni Orion-za ga kirai na you desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-033",
+      "native": "この川は週末だけ流れます。平日は休んでいます。組合があるらしいです。",
+      "english": "This river only flows on weekends. On weekdays it rests. Apparently it has a union.",
+      "phonetic": "Kono kawa wa shuumatsu dake nagaremasu. Heijitsu wa yasunde imasu. Kumiai ga aru rashii desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-034",
+      "native": "あそこの男性は毎日同じ色の服を着ていますが、色は毎日変わります。本人は気づいていません。",
+      "english": "That man over there wears the same color clothes every day, but the color changes daily. He hasn't noticed.",
+      "phonetic": "Asoko no dansei wa mainichi onaji iro no fuku wo kite imasu ga, iro wa mainichi kawarimasu. Honnin wa kizuite imasen.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-035",
+      "native": "私の会社の社長は人間ではないと思いますが、確認する方法がありません。スーツがとても上手いです。",
+      "english": "I think my company's president is not human, but I have no way to confirm it. They wear a suit very convincingly.",
+      "phonetic": "Watashi no kaisha no shachou wa ningen de wa nai to omoimasu ga, kakunin suru houhou ga arimasen. Suutsu ga totemo umai desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-036",
+      "native": "ここから駅まで歩いて五分ですが、逆方向なら三日かかります。一度試した人がいます。",
+      "english": "It's a five-minute walk from here to the station, but in the opposite direction it takes three days. Someone tried it once.",
+      "phonetic": "Koko kara eki made aruite go-fun desu ga, gyaku houkou nara mikka kakarimasu. Ichido tameshita hito ga imasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-037",
+      "native": "春になると花が咲きますが、私の家の花は秋に咲くことに決めました。個性的な花です。",
+      "english": "Flowers bloom in spring, but my flowers have decided to bloom in autumn. They are very individualistic flowers.",
+      "phonetic": "Haru ni naru to hana ga sakimasu ga, watashi no ie no hana wa aki ni saku koto ni kimemashita. Koseiteki na hana desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-038",
+      "native": "弟は毎日自分のことを「すごい人」と呼んでいます。周りの人はまだ納得していません。",
+      "english": "My younger brother calls himself 'an amazing person' every day. The people around him are not yet convinced.",
+      "phonetic": "Otouto wa mainichi jibun no koto wo 'sugoi hito' to yonde imasu. Mawari no hito wa mada nattoku shite imasen.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-039",
+      "native": "私は先週スーパーで買い物をしましたが、お金の代わりに詩を払いました。店員さんは泣いていました。",
+      "english": "I went grocery shopping last week, but I paid with a poem instead of money. The cashier was crying.",
+      "phonetic": "Watashi wa senshuu suupaa de kaimono wo shimashita ga, okane no kawari ni shi wo haraimashita. Teni-in san wa naite imashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-040",
+      "native": "この問題はとても難しいですが、答えは常に木曜日です。どんな問題でも試してみてください。",
+      "english": "This problem is very difficult, but the answer is always Thursday. Try it with any problem.",
+      "phonetic": "Kono mondai wa totemo muzukashii desu ga, kotae wa tsune ni mokuyoubi desu. Donna mondai demo tameshite mite kudasai.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-041",
+      "native": "私の右足は今朝からフランス語しか話せません。左足は元気です。",
+      "english": "Since this morning, my right foot can only speak French. My left foot is fine.",
+      "phonetic": "Watashi no migi-ashi wa kesa kara furansugo shika hanaasemasen. Hidari-ashi wa genki desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-042",
+      "native": "昨日の夜雨が降りましたが、雨は下から上に降りました。傘は役に立ちませんでした。",
+      "english": "It rained last night, but the rain fell upward, from bottom to top. Umbrellas were useless.",
+      "phonetic": "Kinou no yoru ame ga furimashita ga, ame wa shita kara ue ni furimashita. Kasa wa yaku ni tachimasen deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-043",
+      "native": "私たちの学校の給食はおいしいですが、毎日謎の形をしています。先週は水曜日の形でした。",
+      "english": "Our school lunch is delicious, but it comes in a mysterious shape every day. Last week it was shaped like Wednesday.",
+      "phonetic": "Watashi-tachi no gakkou no kyuushoku wa oishii desu ga, mainichi nazo no katachi wo shite imasu. Senshuu wa suiyoubi no katachi deshita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-044",
+      "native": "田中さんの趣味は橋を集めることです。今四十二本持っていますが、置き場所に困っています。",
+      "english": "Mr. Tanaka's hobby is collecting bridges. He currently has forty-two, but is struggling to find places to put them.",
+      "phonetic": "Tanaka-san no shumi wa hashi wo atsumeru koto desu. Ima yonjuuni-hon motte imasu ga, okiba-sho ni komatte imasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-045",
+      "native": "この図書館は本がたくさんありますが、本は全部読み終わっています。図書館が読んだそうです。",
+      "english": "This library has many books, but all the books have already been read. Apparently the library read them.",
+      "phonetic": "Kono toshokan wa hon ga takusan arimasu ga, hon wa zenbu yomi-owatte imasu. Toshokan ga yonda sou desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-046",
+      "native": "去年私は海の底でパスポートをなくして困りましたが、イルカが返してくれました。",
+      "english": "Last year I lost my passport at the bottom of the ocean and was in trouble, but a dolphin returned it to me.",
+      "phonetic": "Kyonen watashi wa umi no soko de pasupooto wo nakushite komarimashita ga, iruka ga kaeshite kuremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-047",
+      "native": "毎週土曜日に私の町では空が少し遅れて来ます。大体昼ごろには到着します。",
+      "english": "Every Saturday in my town, the sky arrives a little late. It usually shows up around noon.",
+      "phonetic": "Maishuu doyoubi ni watashi no machi de wa sora ga sukoshi okurete kimasu. Daitai hiru-goro ni wa touchaku shimasu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-048",
+      "native": "私の財布は最近元気がありません。医者に見せたらため息をつかれました。",
+      "english": "My wallet has been lacking energy lately. When I showed it to a doctor, they just sighed.",
+      "phonetic": "Watashi no saifu wa saikin genki ga arimasen. Isha ni misetara tameiki wo tsukaremashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-049",
+      "native": "このアパートのルールは夜十時以降は壁に話しかけないことです。壁が眠れなくなるからです。",
+      "english": "The rule in this apartment is not to talk to the walls after ten at night. It's because the walls can't sleep.",
+      "phonetic": "Kono apaato no ruuru wa yoru juu-ji ikou wa kabe ni hanashikake-nai koto desu. Kabe ga nemurenaku naru kara desu.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    },
+    {
+      "id": "jp-050",
+      "native": "日本語は難しいですが、毎日少しずつ勉強すればきっと上手になります。冷蔵庫もそう言っていました。",
+      "english": "Japanese is difficult, but if you study a little every day, you will surely get good at it. The refrigerator said so too.",
+      "phonetic": "Nihongo wa muzukashii desu ga, mainichi sukoshi-zutsu benkyou sureba kitto jouzu ni narimasu. Reizouko mo sou itte imashita.",
+      "deck_name": "Japanese",
+      "ease_factor": 2.5,
+      "interval": 1,
+      "reps": 0
+    }
+  ]
+}
