@@ -8,6 +8,7 @@ import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { LANGUAGES, type LanguageMeta, type Difficulty, type FlashCard } from '@/lib/languages';
 import { applyRating, defaultProgress, isDue, type CardProgress } from '@/lib/sm2';
+import { loadStreak, recordStudyActivity, type StreakData } from '@/lib/streak';
 
 // ── Local storage key ──────────────────────────────────────────────────────
 const STORAGE_KEY = 'linguarep_progress';
@@ -72,16 +73,17 @@ export default function StudyPage() {
   const [progress, setProgress]         = useState<Record<string, CardProgress>>({});
   const [sessionDone, setSessionDone]   = useState<number>(0);
   const [loading, setLoading]           = useState(false);
-  const [isPro, setIsPro]               = useState(false);
+  const [isPro, setIsPro]       = useState(false);
+  const [streak, setStreak]     = useState<StreakData | null>(null);
 
-  // Load progress from localStorage on mount, and check Pro status via cookie
+  // Load progress, streak, and Pro status on mount
   useEffect(() => {
     setProgress(loadProgress());
-    // Verify Whop membership server-side (reads httpOnly cookie)
+    setStreak(loadStreak());
     fetch('/api/whop/verify')
       .then(r => r.json())
       .then(({ pro }) => setIsPro(Boolean(pro)))
-      .catch(() => {}); // silently fail — free tier remains available
+      .catch(() => {});
   }, []);
 
   // Load cards when language/difficulty changes
@@ -122,6 +124,7 @@ export default function StudyPage() {
     const updated = { ...stored, [current.id]: next };
     saveProgress(updated);
     setProgress(updated);
+    setStreak(recordStudyActivity());
 
     const remaining = queue.slice(1);
     setQueue(remaining);
@@ -162,18 +165,29 @@ export default function StudyPage() {
           <Link href="/" className="font-bold text-lg tracking-tight">
             Lingua<span className="text-indigo-400">Rep</span>
           </Link>
-          {isPro ? (
-            <span className="text-xs font-semibold bg-indigo-600/20 text-indigo-400 border border-indigo-500/30 px-3 py-1 rounded-full">
-              ✦ Pro
-            </span>
-          ) : (
-            <a
-              href={WHOP_OAUTH_URL}
-              className="text-xs font-semibold bg-white/5 hover:bg-white/10 text-white/60 hover:text-white border border-white/10 px-3 py-1 rounded-full transition-colors"
-            >
-              Already paid? Connect →
-            </a>
-          )}
+          <div className="flex items-center gap-2">
+            {/* Streak counter */}
+            {streak && streak.currentStreak > 0 && (
+              <Link href="/stats" className="flex items-center gap-1 text-xs font-semibold bg-orange-500/10 text-orange-400 border border-orange-500/20 px-3 py-1 rounded-full hover:bg-orange-500/20 transition-colors">
+                🔥 {streak.currentStreak} day{streak.currentStreak !== 1 ? 's' : ''}
+              </Link>
+            )}
+            <Link href="/stats" className="text-xs text-white/40 hover:text-white/70 transition-colors px-2 py-1">
+              Stats
+            </Link>
+            {isPro ? (
+              <span className="text-xs font-semibold bg-indigo-600/20 text-indigo-400 border border-indigo-500/30 px-3 py-1 rounded-full">
+                ✦ Pro
+              </span>
+            ) : (
+              <a
+                href={WHOP_OAUTH_URL}
+                className="text-xs font-semibold bg-white/5 hover:bg-white/10 text-white/60 hover:text-white border border-white/10 px-3 py-1 rounded-full transition-colors"
+              >
+                Already paid? Connect →
+              </a>
+            )}
+          </div>
         </nav>
 
         <main className="max-w-4xl mx-auto px-4 py-12">
