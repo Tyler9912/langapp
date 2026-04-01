@@ -60,8 +60,12 @@ The algorithm widens the interval when you know a card well and shrinks it when 
 - Pro tier: $9.99/mo (full access, all languages)
 - localStorage progress (no account needed for free tier)
 
-### Phase 2 — Monetization (next)
-- [ ] Whop subscription gating (replace `FREE_LIMIT` placeholder)
+### Phase 2 — Monetization ✅ DONE
+- [x] Whop checkout button wired (`plan_GK7p2zHt1GmbD`)
+- [x] Whop OAuth flow — after purchase, "Already paid? Connect →" links account
+- [x] `/api/whop/callback` — exchanges OAuth code, verifies membership, sets cookie
+- [x] `/api/whop/verify` — re-validates on every study page load
+- [x] Pro badge in nav, full card access unlocked for verified members
 - [ ] Streak tracking (daily review chain)
 - [ ] Stats dashboard (cards learned, accuracy, streak, days until next review)
 - [ ] Neon Postgres for cross-device progress sync (Pro feature)
