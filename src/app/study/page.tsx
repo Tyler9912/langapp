@@ -26,6 +26,23 @@ function saveProgress(p: Record<string, CardProgress>) {
 // ── Free tier card limit ───────────────────────────────────────────────────
 const FREE_LIMIT = 10;
 
+// ── BCP-47 language codes for Web Speech API TTS ─────────────────────────
+const LANG_BCP47: Record<string, string> = {
+  chinese:  'zh-CN',
+  japanese: 'ja-JP',
+  russian:  'ru-RU',
+  spanish:  'es-ES',
+  thai:     'th-TH',
+};
+
+function speak(text: string, langCode: string) {
+  if (typeof window === 'undefined' || !window.speechSynthesis) return;
+  window.speechSynthesis.cancel(); // stop anything currently playing
+  const utt = new SpeechSynthesisUtterance(text);
+  utt.lang = LANG_BCP47[langCode] ?? 'en-US';
+  window.speechSynthesis.speak(utt);
+}
+
 // ── Rating button config ───────────────────────────────────────────────────
 const RATINGS = [
   { value: 1 as const, label: 'Again', sublabel: '< 1 day',  color: 'bg-red-600 hover:bg-red-500' },
@@ -297,33 +314,47 @@ export default function StudyPage() {
       <main className="flex-1 flex flex-col items-center justify-center px-4 py-8 gap-6">
         {current && (
           <>
-            {/* Flip card */}
+            {/* Flip card — height is auto so long sentences don't overflow */}
             <div
               className="flip-card w-full max-w-lg cursor-pointer select-none"
-              style={{ height: '280px' }}
               onClick={() => setFlipped(f => !f)}
               role="button"
               aria-label={flipped ? 'Card showing answer' : 'Card showing question — click to flip'}
             >
-              <div className={`flip-card-inner ${flipped ? 'flipped' : ''}`} style={{ height: '280px' }}>
+              <div className={`flip-card-inner ${flipped ? 'flipped' : ''}`}>
                 {/* Front — native script */}
-                <div className="flip-card-front bg-[#111] border border-white/10 rounded-2xl flex flex-col items-center justify-center p-8 gap-3">
-                  <div className="text-white/30 text-xs uppercase tracking-widest mb-2">
+                <div className="flip-card-front bg-[#111] border border-white/10 rounded-2xl flex flex-col items-center justify-center p-8 gap-3 min-h-[220px]">
+                  <div className="text-white/50 text-xs uppercase tracking-widest mb-2">
                     {selectedLang?.label} · {difficulty === 'easy' ? 'Easy' : 'Advanced'}
                   </div>
-                  <div className="text-4xl sm:text-5xl font-bold text-center leading-tight">
+                  {/* Font size shrinks for longer text so it always fits */}
+                  <div className={`font-bold text-center leading-tight ${
+                    current.native.length > 20 ? 'text-2xl sm:text-3xl' :
+                    current.native.length > 8  ? 'text-3xl sm:text-4xl' :
+                                                  'text-4xl sm:text-5xl'
+                  }`}>
                     {current.native}
                   </div>
                   {current.phonetic && (
-                    <div className="text-white/50 text-base mt-2 text-center">{current.phonetic}</div>
+                    <div className="text-white/50 text-sm mt-1 text-center">{current.phonetic}</div>
                   )}
-                  <div className="mt-4 text-white/50 text-xs">Click or press Space to flip</div>
+                  {/* Audio button — speaks the native word/phrase aloud */}
+                  <button
+                    onClick={(e) => { e.stopPropagation(); speak(current.native, selectedLang?.code ?? ''); }}
+                    aria-label="Hear pronunciation"
+                    className="mt-2 flex items-center gap-1.5 text-indigo-400 hover:text-indigo-300 text-xs font-medium transition-colors bg-indigo-500/10 hover:bg-indigo-500/20 px-3 py-1.5 rounded-full"
+                  >
+                    🔊 Hear it
+                  </button>
+                  <div className="mt-2 text-white/50 text-xs">Click or press Space to flip</div>
                 </div>
 
                 {/* Back — English translation */}
-                <div className="flip-card-back bg-[#1a1a1a] border border-indigo-500/30 rounded-2xl flex flex-col items-center justify-center p-8 gap-3">
+                <div className="flip-card-back bg-[#1a1a1a] border border-indigo-500/30 rounded-2xl flex flex-col items-center justify-center p-8 gap-3 min-h-[220px]">
                   <div className="text-indigo-400 text-xs uppercase tracking-widest mb-2">Translation</div>
-                  <div className="text-2xl sm:text-3xl font-semibold text-center leading-snug">
+                  <div className={`font-semibold text-center leading-snug ${
+                    current.english.length > 30 ? 'text-xl sm:text-2xl' : 'text-2xl sm:text-3xl'
+                  }`}>
                     {current.english}
                   </div>
                   <div className="mt-4 text-white/50 text-xs">How well did you know this?</div>
