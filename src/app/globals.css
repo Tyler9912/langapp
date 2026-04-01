@@ -15,7 +15,9 @@
   --muted:     rgba(241,245,249,0.45);
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+/* Tailwind v4 already resets margin/padding/box-sizing in @layer base.
+   Do NOT add an unlayered * { margin:0; padding:0 } here — it sits above
+   @layer utilities in the cascade and would kill every pt-*, mx-auto, etc. */
 
 html { scroll-behavior: smooth; }
 
