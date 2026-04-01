@@ -23,8 +23,16 @@ function saveProgress(p: Record<string, CardProgress>) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(p));
 }
 
-// ── Free tier card limit ───────────────────────────────────────────────────
+// ── Free tier card limit (Pro users get unlimited) ────────────────────────
 const FREE_LIMIT = 10;
+
+// Whop OAuth URL — kicks off the "connect account" flow after purchase
+const WHOP_OAUTH_URL =
+  `https://whop.com/oauth?client_id=${process.env.NEXT_PUBLIC_WHOP_CLIENT_ID}` +
+  `&redirect_uri=${encodeURIComponent(
+    (process.env.NEXT_PUBLIC_BASE_URL ?? 'https://langapp-rho.vercel.app') +
+    '/api/whop/callback'
+  )}&response_type=code`;
 
 // ── BCP-47 language codes for Web Speech API TTS ─────────────────────────
 const LANG_BCP47: Record<string, string> = {
@@ -64,9 +72,17 @@ export default function StudyPage() {
   const [progress, setProgress]         = useState<Record<string, CardProgress>>({});
   const [sessionDone, setSessionDone]   = useState<number>(0);
   const [loading, setLoading]           = useState(false);
+  const [isPro, setIsPro]               = useState(false);
 
-  // Load progress from localStorage on mount
-  useEffect(() => { setProgress(loadProgress()); }, []);
+  // Load progress from localStorage on mount, and check Pro status via cookie
+  useEffect(() => {
+    setProgress(loadProgress());
+    // Verify Whop membership server-side (reads httpOnly cookie)
+    fetch('/api/whop/verify')
+      .then(r => r.json())
+      .then(({ pro }) => setIsPro(Boolean(pro)))
+      .catch(() => {}); // silently fail — free tier remains available
+  }, []);
 
   // Load cards when language/difficulty changes
   useEffect(() => {
@@ -79,9 +95,8 @@ export default function StudyPage() {
     import(`@/lib/cards/${selectedLang.code}.json`)
       .then((mod) => {
         const allCards: FlashCard[] = mod[difficulty] ?? [];
-        // Free tier: limit to FREE_LIMIT cards
-        // TODO: gate this with Whop subscription check
-        const limited = allCards.slice(0, FREE_LIMIT);
+        // Pro users get all cards; free tier capped at FREE_LIMIT
+        const limited = isPro ? allCards : allCards.slice(0, FREE_LIMIT);
         setCards(limited);
 
         // Build queue: due cards first, then new cards
@@ -147,6 +162,18 @@ export default function StudyPage() {
           <Link href="/" className="font-bold text-lg tracking-tight">
             Lingua<span className="text-indigo-400">Rep</span>
           </Link>
+          {isPro ? (
+            <span className="text-xs font-semibold bg-indigo-600/20 text-indigo-400 border border-indigo-500/30 px-3 py-1 rounded-full">
+              ✦ Pro
+            </span>
+          ) : (
+            <a
+              href={WHOP_OAUTH_URL}
+              className="text-xs font-semibold bg-white/5 hover:bg-white/10 text-white/60 hover:text-white border border-white/10 px-3 py-1 rounded-full transition-colors"
+            >
+              Already paid? Connect →
+            </a>
+          )}
         </nav>
 
         <main className="max-w-4xl mx-auto px-4 py-12">

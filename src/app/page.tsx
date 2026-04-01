@@ -159,9 +159,10 @@ export default function LandingPage() {
               <li className="flex items-start gap-2"><span className="text-indigo-400 mt-0.5">✓</span> Progress synced across devices</li>
               <li className="flex items-start gap-2"><span className="text-indigo-400 mt-0.5">✓</span> Streak tracking + stats</li>
             </ul>
-            {/* TODO: replace href with Whop checkout link once account is set up */}
             <a
-              href="#pricing"
+              href="https://whop.com/checkout/plan_GK7p2zHt1GmbD"
+              target="_blank"
+              rel="noopener noreferrer"
               className="block text-center text-sm font-semibold bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-3 rounded-full transition-colors"
             >
               Get Pro — $9.99/mo
