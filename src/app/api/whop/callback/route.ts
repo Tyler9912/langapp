@@ -10,9 +10,9 @@
 
 import { NextRequest, NextResponse } from 'next/server';
 
-// Whop new Apps system: App ID is the OAuth client_id, API key is the secret
-const WHOP_CLIENT_ID     = process.env.NEXT_PUBLIC_WHOP_APP_ID!;
-const WHOP_CLIENT_SECRET = process.env.WHOP_API_KEY!;
+// Whop OAuth credentials (from Whop dashboard → OAuth section)
+const WHOP_CLIENT_ID     = process.env.WHOP_CLIENT_ID!;
+const WHOP_CLIENT_SECRET = process.env.WHOP_CLIENT_SECRET!;
 const BASE_URL           = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://langapp-rho.vercel.app';
 
 export async function GET(req: NextRequest) {

@@ -26,9 +26,9 @@ function saveProgress(p: Record<string, CardProgress>) {
 // ── Free tier card limit (Pro users get unlimited) ────────────────────────
 const FREE_LIMIT = 10;
 
-// Whop OAuth URL — uses App ID as client_id (Whop's new Apps system)
+// Whop OAuth URL — uses OAuth Client ID (from Whop OAuth section)
 const WHOP_OAUTH_URL =
-  `https://whop.com/oauth?client_id=${process.env.NEXT_PUBLIC_WHOP_APP_ID}` +
+  `https://whop.com/oauth?client_id=${process.env.NEXT_PUBLIC_WHOP_CLIENT_ID}` +
   `&redirect_uri=${encodeURIComponent(
     (process.env.NEXT_PUBLIC_BASE_URL ?? 'https://langapp-rho.vercel.app') +
     '/api/whop/callback'
