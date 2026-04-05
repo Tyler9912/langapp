@@ -57,10 +57,11 @@ const STATS = [
 ];
 
 // Subtle animated gradient orb — pure CSS, no JS
-function Orb({ className }: { className: string }) {
+function Orb({ className, style }: { className: string; style?: React.CSSProperties }) {
   return (
     <div
       className={`pointer-events-none absolute rounded-full blur-3xl ${className}`}
+      style={style}
       aria-hidden="true"
     />
   );
